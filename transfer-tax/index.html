@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산 양도소득세 간이 계산기 2026 | 장기보유특별공제·1세대 1주택 | KCalcHub</title>
+<meta name="description" content="양도가액·취득가액·필요경비와 보유·거주기간, 1세대 1주택 여부를 넣으면 양도차익, 장기보유특별공제(최대 80%), 기본공제 250만원, 누진세율 6~45%를 적용한 양도소득세를 계산합니다.">
+<meta name="keywords" content="양도소득세 계산기, 부동산 양도세, 장기보유특별공제, 1세대 1주택 비과세 12억, 양도소득세 세율 2026, 고가주택 안분">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://realjaykim.github.io/kcalchub/transfer-tax/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCalcHub">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부동산 양도소득세 간이 계산기 (2026년 기준)">
+<meta property="og:description" content="양도차익에서 장기보유특별공제와 기본공제를 빼고 누진세율로 세액을 계산합니다.">
+<meta property="og:url" content="https://realjaykim.github.io/kcalchub/transfer-tax/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f2942">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=7">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "부동산 양도소득세 간이 계산기",
+      "url": "https://realjaykim.github.io/kcalchub/transfer-tax/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko-KR",
+      "description": "양도가액, 취득가액, 필요경비, 보유·거주기간, 1세대 1주택 여부로 양도차익과 장기보유특별공제, 양도소득세를 계산합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://realjaykim.github.io/kcalchub/" },
+        { "@type": "ListItem", "position": 2, "name": "양도소득세 계산기", "item": "https://realjaykim.github.io/kcalchub/transfer-tax/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1세대 1주택은 양도소득세가 전액 비과세인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "양도가액이 12억원 이하이고 2년 이상 보유(취득 당시 조정대상지역이면 2년 이상 거주) 요건을 갖추면 양도소득세가 비과세됩니다. 12억원을 넘는 고가주택은 12억원 초과분의 비율만큼 양도차익을 안분해 과세합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "장기보유특별공제는 최대 얼마까지 받을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "1세대 1주택은 보유기간 연 4%(최대 40%)와 거주기간 연 4%(최대 40%)를 합산해 최대 80%까지 공제받습니다. 2년 이상 거주해야 하고 보유기간은 3년 이상이어야 합니다. 그 외 부동산은 3년 이상 보유 시 6%에서 시작해 매년 2%씩 늘어 15년 이상이면 30%입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "양도소득세 세율은 몇 퍼센트인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보유 2년 이상인 부동산은 종합소득과 같은 기본세율이 적용됩니다. 과세표준 1,400만원 이하 6%, 5,000만원 이하 15%, 8,800만원 이하 24%, 1억5,000만원 이하 35%, 3억원 이하 38%, 5억원 이하 40%, 10억원 이하 42%, 10억원 초과 45%이며, 산출세액의 10%가 지방소득세로 붙습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "다주택자 중과세율도 반영되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 기본세율만 적용합니다. 조정대상지역 다주택 중과(2주택 +20%p, 3주택 이상 +30%p)는 한시 배제가 2026년 5월 9일 양도분까지였으므로, 그 이후 양도하는 조정대상지역 다주택 주택은 중과세율을 따로 검토해야 합니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#tools">계산기</a>
+      <a href="./" aria-current="page">양도세</a>
+      <a href="../about/">소개</a>
+      <a href="../contact/">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <div class="page-head">
+      <nav class="breadcrumb" aria-label="위치"><a href="../">홈</a><span>/</span>양도소득세 계산기</nav>
+      <h1>부동산 양도소득세 간이 계산기</h1>
+      <p class="lead">양도가액·취득가액·필요경비와 보유·거주기간, 1세대 1주택 여부를 넣으면 양도차익에서 장기보유특별공제와 기본공제를 빼고 누진세율로 세액을 계산합니다. 지방소득세를 포함한 총 납부세액까지 보여 줍니다.</p>
+    </div>
+
+    <div class="calc-layout">
+      <form class="panel" id="tt-form" novalidate>
+        <div class="panel-title">
+          <h2>양도 조건</h2>
+          <span class="hint">원 단위</span>
+        </div>
+        <div class="panel-body">
+
+        <div class="field">
+          <label for="sell">양도가액</label>
+          <div class="input-wrap">
+            <input id="sell" data-money inputmode="numeric" value="900,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">실제 매매 계약 금액.</span>
+        </div>
+
+        <div class="field">
+          <label for="buy">취득가액</label>
+          <div class="input-wrap">
+            <input id="buy" data-money inputmode="numeric" value="520,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">취득 당시 실제 거래가액. 취득세는 필요경비로 넣습니다.</span>
+        </div>
+
+        <div class="field">
+          <label for="expense">필요경비</label>
+          <div class="input-wrap">
+            <input id="expense" data-money inputmode="numeric" value="18,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">취득세·등기비용·중개보수·자본적 지출(확장 공사 등) 중 증빙이 있는 금액.</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="hold-y">보유기간</label>
+            <div class="input-wrap">
+              <input id="hold-y" type="number" min="0" max="60" step="1" value="8">
+              <span class="unit">년</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="hold-m" class="sr-only">보유기간 개월</label>
+            <div class="input-wrap">
+              <input id="hold-m" type="number" min="0" max="11" step="1" value="3">
+              <span class="unit">개월</span>
+            </div>
+          </div>
+        </div>
+        <span class="hint field-note">취득일부터 양도일까지. 1세대 1주택 장기보유특별공제는 3년 이상부터 적용됩니다.</span>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="live-y">거주기간</label>
+            <div class="input-wrap">
+              <input id="live-y" type="number" min="0" max="60" step="1" value="8">
+              <span class="unit">년</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="live-m" class="sr-only">거주기간 개월</label>
+            <div class="input-wrap">
+              <input id="live-m" type="number" min="0" max="11" step="1" value="3">
+              <span class="unit">개월</span>
+            </div>
+          </div>
+        </div>
+        <span class="hint field-note">1세대 1주택의 거주 공제(연 4%, 최대 40%)에 쓰입니다. 보유기간을 넘을 수 없습니다.</span>
+
+        <div class="field">
+          <span class="label" id="own-label">1세대 1주택 여부</span>
+          <div class="seg" data-name="onehouse" role="group" aria-labelledby="own-label">
+            <button type="button" data-value="no" aria-pressed="true">아님</button>
+            <button type="button" data-value="yes" aria-pressed="false">1세대 1주택</button>
+          </div>
+          <span class="hint">2년 이상 보유 요건을 갖춘 경우에만 선택하세요. 12억원 이하이면 비과세됩니다.</span>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" type="submit">계산하기</button>
+          <button class="btn secondary" type="reset" id="tt-reset" style="width:auto;padding:0 14px">초기화</button>
+        </div>
+        </div>
+      </form>
+
+      <div class="result-panel" aria-live="polite">
+        <div class="result-head">
+          <h2>예상 결과</h2>
+          <span>2026년 세법 · 참고치</span>
+        </div>
+
+        <div class="summary-box">
+          <div class="summary-label">총 납부세액 (지방소득세 포함)</div>
+          <div class="summary-value" id="r-total">—</div>
+          <div class="summary-sub" id="r-total-sub">산출세액 — · 실효세율 —</div>
+          <div class="badge ok" id="r-badge">과세 대상</div>
+        </div>
+
+        <table class="spec-table">
+          <caption>주요 지표</caption>
+          <tbody>
+            <tr><th scope="row">양도차익</th><td id="r-gain">—</td></tr>
+            <tr><th scope="row">과세대상 양도차익</th><td><span id="r-taxable-gain">—</span><span class="cell-note" id="r-taxable-note">비과세·안분 반영</span></td></tr>
+            <tr><th scope="row">장기보유특별공제율</th><td id="r-lthd-rate">—</td></tr>
+            <tr><th scope="row">과세표준</th><td id="r-base">—</td></tr>
+            <tr><th scope="row">적용 세율</th><td id="r-rate">—</td></tr>
+          </tbody>
+        </table>
+
+        <table class="spec-table">
+          <caption>산출 내역</caption>
+          <tbody>
+            <tr><th scope="row">양도가액</th><td id="d-sell">—</td></tr>
+            <tr><th scope="row">취득가액</th><td id="d-buy">—</td></tr>
+            <tr><th scope="row">필요경비</th><td id="d-expense">—</td></tr>
+            <tr><th scope="row">양도차익</th><td id="d-gain">—</td></tr>
+            <tr><th scope="row">비과세·안분 후 양도차익</th><td id="d-taxable-gain">—</td></tr>
+            <tr><th scope="row">장기보유특별공제액</th><td id="d-lthd">—</td></tr>
+            <tr><th scope="row">양도소득금액</th><td id="d-income">—</td></tr>
+            <tr><th scope="row">양도소득 기본공제</th><td>2,500,000원</td></tr>
+            <tr><th scope="row">과세표준</th><td id="d-base">—</td></tr>
+            <tr><th scope="row">산출세액</th><td id="d-calc">—</td></tr>
+            <tr><th scope="row">지방소득세 (10%)</th><td id="d-local">—</td></tr>
+            <tr class="total"><th scope="row">총 납부세액</th><td id="d-total">—</td></tr>
+          </tbody>
+        </table>
+
+        <div class="note" id="r-warning" hidden></div>
+        <div class="note info">
+          <span aria-hidden="true">※</span>
+          <span>다주택 중과, 8년 자경 감면, 일시적 2주택 특례, 상속·증여 주택의 취득가액 산정은 반영하지 않습니다. 실제 세액은 예정신고 전에 세무 전문가에게 확인하세요.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="prose" style="margin:20px 0 0">
+      <h2 id="what">양도소득세 계산 순서</h2>
+      <p>양도소득세는 <strong>양도가액에서 취득가액과 필요경비를 뺀 양도차익</strong>에서 출발합니다. 여기서 장기보유특별공제와 기본공제 250만원을 차감해 과세표준을 만들고, 보유기간에 맞는 세율을 곱합니다. 산출세액의 10%가 지방소득세로 추가됩니다.</p>
+
+      <div class="formula">
+        <span class="c">// 1단계 — 양도차익</span><br>
+        양도차익 = 양도가액 − 취득가액 − 필요경비<br><br>
+        <span class="c">// 2단계 — 1세대 1주택 판정</span><br>
+        12억원 이하 + 2년 이상 보유 → <b>비과세</b><br>
+        12억원 초과 → 과세대상 양도차익 = 양도차익 × (양도가액 − 12억) ÷ 양도가액<br><br>
+        <span class="c">// 3단계 — 공제</span><br>
+        장기보유특별공제 = 과세대상 양도차익 × 공제율<br>
+        과세표준 = 과세대상 양도차익 − 장특공제 − 2,500,000<br><br>
+        <span class="c">// 4단계 — 세액</span><br>
+        <b>산출세액 = 과세표준 × 세율 − 누진공제</b><br>
+        총 납부세액 = 산출세액 × 1.1 (지방소득세 포함)
+      </div>
+
+      <h3>장기보유특별공제율</h3>
+      <table>
+        <thead><tr><th>구분</th><th>공제율</th><th>요건</th></tr></thead>
+        <tbody>
+          <tr><td>1세대 1주택</td><td>보유 연 4%(최대 40%) + 거주 연 4%(최대 40%) = 최대 80%</td><td>3년 이상 보유, 2년 이상 거주</td></tr>
+          <tr><td>그 외 부동산</td><td>3년 6%, 매년 2% 추가, 15년 이상 30%</td><td>3년 이상 보유</td></tr>
+        </tbody>
+      </table>
+      <p>1세대 1주택이라도 거주 2년을 채우지 못하면 1세대 1주택 공제(최대 80%)를 받을 수 없고 일반 공제(최대 30%)만 적용됩니다. 거주기간은 보유기간을 넘을 수 없습니다.</p>
+
+      <h3>기본세율 (2026년)</h3>
+      <table>
+        <thead><tr><th class="num">과세표준</th><th class="num">세율</th><th class="num">누진공제</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1,400만원 이하</td><td class="num">6%</td><td class="num">—</td></tr>
+          <tr><td class="num">1,400만 ~ 5,000만원</td><td class="num">15%</td><td class="num">126만원</td></tr>
+          <tr><td class="num">5,000만 ~ 8,800만원</td><td class="num">24%</td><td class="num">576만원</td></tr>
+          <tr><td class="num">8,800만 ~ 1억5,000만원</td><td class="num">35%</td><td class="num">1,544만원</td></tr>
+          <tr><td class="num">1억5,000만 ~ 3억원</td><td class="num">38%</td><td class="num">1,994만원</td></tr>
+          <tr><td class="num">3억 ~ 5억원</td><td class="num">40%</td><td class="num">2,594만원</td></tr>
+          <tr><td class="num">5억 ~ 10억원</td><td class="num">42%</td><td class="num">3,594만원</td></tr>
+          <tr><td class="num">10억원 초과</td><td class="num">45%</td><td class="num">6,594만원</td></tr>
+        </tbody>
+      </table>
+      <p>주택을 1년 미만 보유하고 양도하면 70%, 1년 이상 2년 미만이면 60%의 단기양도 세율이 적용됩니다. 이 계산기도 이 구간을 반영합니다.</p>
+
+      <h2 id="example">계산 예시</h2>
+      <p>9억원에 판 주택(취득 5억2,000만원, 필요경비 1,800만원, 8년 3개월 보유, 일반 과세) 기준입니다.</p>
+      <table>
+        <thead><tr><th>구분</th><th class="num">금액</th></tr></thead>
+        <tbody>
+          <tr><td>양도차익</td><td class="num">3억6,200만원</td></tr>
+          <tr><td>장기보유특별공제 (16%)</td><td class="num">5,792만원</td></tr>
+          <tr><td>과세표준 (기본공제 250만원 차감)</td><td class="num">3억153만원</td></tr>
+          <tr><td>산출세액 (40% 구간)</td><td class="num">9,466만원</td></tr>
+          <tr><td>총 납부세액 (지방세 포함)</td><td class="num">1억413만원</td></tr>
+        </tbody>
+      </table>
+      <p>같은 조건에서 1세대 1주택이고 보유·거주가 각 8년이면 장기보유특별공제가 64%(2억3,168만원)로 커져 과세표준이 1억2,782만원까지 줄고, 총 납부세액은 약 3,149만원이 됩니다. 보유기간과 거주기간을 바꿔 두 경우를 비교해 보세요.</p>
+      <p>참고로 양도가액이 12억원 이하라면 1세대 1주택은 비과세이므로 세액이 0원으로 나옵니다. 위 예시는 일반 과세 기준의 계산입니다.</p>
+
+      <h2 id="check">신고 전에 확인할 것</h2>
+      <ul>
+        <li><strong>취득가액 증빙</strong> — 매매계약서·잔금 영수증이 없으면 기준시가로 추계될 수 있어 세액이 달라집니다.</li>
+        <li><strong>필요경비 범위</strong> — 취득세, 중개보수, 법무사 비용, 발코니 확장 같은 자본적 지출은 인정되고 단순 수리비·관리비는 대개 제외됩니다.</li>
+        <li><strong>1세대 1주택 요건</strong> — 세대 전체가 보유한 주택이 1채여야 하고, 2년 이상 보유해야 합니다. 취득 당시 조정대상지역이었다면 2년 이상 거주도 필요합니다.</li>
+        <li><strong>신고 기한</strong> — 양도일이 속한 달의 말일부터 2개월 안에 예정신고·납부해야 합니다.</li>
+      </ul>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>12억원을 넘는 1세대 1주택은 어떻게 과세되나요?</summary>
+          <div class="a"><p>고가주택으로 보아 전체 양도차익 중 12억원 초과분의 비율만큼만 과세합니다. 예를 들어 15억원에 팔았다면 양도차익의 20%((15억−12억)÷15억)가 과세대상이 되고, 여기에 장기보유특별공제(최대 80%)가 적용됩니다. 이 계산기가 같은 방식으로 안분합니다.</p></div>
+        </details>
+        <details>
+          <summary>장기보유특별공제는 1세대 1주택만 받을 수 있나요?</summary>
+          <div class="a"><p>아니요. 3년 이상 보유한 부동산이면 1세대 1주택이 아니어도 일반 공제(3년 6%부터 최대 30%)를 받습니다. 다만 1세대 1주택은 거주기간까지 반영해 최대 80%까지 공제되어 차이가 큽니다.</p></div>
+        </details>
+        <details>
+          <summary>다주택자 중과는 지금도 적용되나요?</summary>
+          <div class="a"><p>조정대상지역 다주택 중과는 2022년 5월 10일부터 2026년 5월 9일 양도분까지 한시적으로 배제됐습니다. 그 이후 양도분은 다시 중과(2주택 기본세율+20%p, 3주택 이상 +30%p)가 적용될 수 있으므로, 다주택자라면 양도 시점과 주택 수를 세무 전문가와 확인해야 합니다. 이 계산기는 중과를 반영하지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary>상속받은 주택의 취득가액은 어떻게 넣나요?</summary>
+          <div class="a"><p>상속의 경우 피상속인의 취득가액과 상속개시일 현재 평가액 중 큰 금액을 취득가액으로 봅니다. 실제로는 상속세 신고 자료나 기준시가를 확인해야 하므로, 이 계산기에는 확인된 금액을 넣고 정확한 세액은 전문가 검토를 받으세요.</p></div>
+        </details>
+        <details>
+          <summary>지방소득세는 왜 함께 내나요?</summary>
+          <div class="a"><p>양도소득세의 10%가 지방소득세로 부과됩니다. 예정신고 때 국세와 함께 납부하며, 이 계산기의 '총 납부세액'은 지방소득세를 포함한 금액입니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <div class="related">
+        <a href="../brokerage-fee/"><strong>부동산 중개보수 계산기</strong><span>매매·임대차 상한 요율과 부가세</span></a>
+        <a href="../jeonse-interest/"><strong>전세대출 이자 · 전월세 전환</strong><span>전세와 월세 비용 비교</span></a>
+        <a href="../dsr/"><strong>부동산 대출 DSR 계산기</strong><span>주담대 한도와 월 상환액</span></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+        <p style="max-width:30em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+      </div>
+      <div>
+        <h4>계산기</h4>
+        <ul>
+          <li><a href="../../rehab//">개인회생 변제금</a></li>
+          <li><a href="../../dsr//">부동산 DSR</a></li>
+          <li><a href="../../jeonse-interest//">전세대출 이자</a></li>
+          <li><a href="../../transfer-tax//">양도소득세</a></li>
+          <li><a href="../../brokerage-fee//">중개보수</a></li>
+          <li><a href="../../salary//">연봉 실수령액</a></li>
+          <li><a href="../../severance//">퇴직금·실업급여</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>사이트</h4>
+        <ul>
+          <li><a href="../about/">소개</a></li>
+          <li><a href="../privacy/">개인정보처리방침</a></li>
+          <li><a href="../contact/">문의</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      KCalcHub의 모든 계산 결과는 공개된 기준값과 일반적인 산식에 따른 참고 자료이며, 법률·세무·금융 자문이 아닙니다. 실제 인가·심사·지급 금액은 관련 기관의 판단에 따르므로 중요한 결정 전에 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+      <div class="copy">© 2026 KCalcHub. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/common.js?v=3"></script>
+<script src="../assets/js/transfer-tax.js?v=1"></script>
+</body>
+</html>

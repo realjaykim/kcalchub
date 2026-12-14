@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KCalcHub | 개인회생 변제금·DSR·퇴직금 계산기 (2026년 기준)</title>
-<meta name="description" content="2026년 기준 생계비·금리를 반영한 개인회생 변제금 자가진단, 부동산 대출 DSR, 퇴직금·실업급여 계산기. 회원가입 없이 브라우저에서 바로 계산하고 계산 근거와 공식을 확인하세요.">
-<meta name="keywords" content="개인회생 변제금 계산기, DSR 계산기, 퇴직금 계산기, 실업급여 계산기, 2026 생계비">
+<title>KCalcHub | 개인회생·DSR·양도세·중개보수·연봉 실수령액 계산기 (2026년 기준)</title>
+<meta name="description" content="2026년 기준 생계비·금리를 반영한 개인회생 변제금, 부동산 대출 DSR, 전세대출 이자·전월세 전환, 양도소득세, 중개보수, 연봉 실수령액, 퇴직금·실업급여 계산기. 회원가입 없이 브라우저에서 바로 계산하고 계산 근거와 공식을 확인하세요.">
+<meta name="keywords" content="개인회생 변제금 계산기, DSR 계산기, 퇴직금 계산기, 실업급여 계산기, 연봉 실수령액 계산기, 양도소득세 계산기, 중개보수 계산기, 전세대출 이자">
 <meta name="robots" content="index, follow">
 <meta name="author" content="KCalcHub">
 <link rel="canonical" href="https://realjaykim.github.io/kcalchub/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KCalcHub">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="KCalcHub | 개인회생 변제금·DSR·퇴직금 계산기">
-<meta property="og:description" content="2026년 기준 생계비·금리를 반영한 금융·노무 계산기 3종. 계산 근거와 공식을 함께 공개합니다.">
+<meta property="og:title" content="KCalcHub | 2026 금융·노무·부동산 계산기 7종">
+<meta property="og:description" content="2026년 기준 생계비·금리를 반영한 금융·노무 계산기 7종. 계산 근거와 공식을 함께 공개합니다.">
 <meta property="og:url" content="https://realjaykim.github.io/kcalchub/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f2942">
@@ -26,7 +26,7 @@
   "name": "KCalcHub",
   "url": "https://realjaykim.github.io/kcalchub/",
   "inLanguage": "ko-KR",
-  "description": "2026년 기준 한국 금융·노무 계산기 모음. 개인회생 변제금, DSR, 퇴직금·실업급여를 브라우저에서 바로 계산합니다.",
+  "description": "2026년 기준 한국 금융·노무·부동산 계산기 모음. 개인회생 변제금, DSR, 전세대출 이자, 양도소득세, 중개보수, 연봉 실수령액, 퇴직금·실업급여를 브라우저에서 바로 계산합니다.",
   "potentialAction": {
     "@type": "SearchAction",
     "target": "https://realjaykim.github.io/kcalchub/?q={search_term_string}",
@@ -58,19 +58,20 @@
     <div class="lead-block">
       <div class="lead-text">
         <h1>금융·노무 계산기</h1>
-        <p>개인회생 변제금, 주택담보대출 DSR, 퇴직금·실업급여를 법령과 고시 기준으로 계산합니다. 입력값은 서버로 보내지 않으며, 결과 화면에 적용 기준과 산출 내역을 함께 표시합니다.</p>
+        <p>개인회생 변제금, 주택담보대출 DSR, 전세대출 이자, 양도소득세, 중개보수, 연봉 실수령액, 퇴직금·실업급여를 법령과 고시 기준으로 계산합니다. 입력값은 서버로 보내지 않으며, 결과 화면에 적용 기준과 산출 내역을 함께 표시합니다.</p>
       </div>
       <div class="lead-search">
         <div class="search-box">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <label class="sr-only" for="hub-search">계산기 검색</label>
-          <input id="hub-search" type="search" placeholder="계산기 검색 — 변제금, DSR, 퇴직금" autocomplete="off">
+          <input id="hub-search" type="search" placeholder="계산기 검색 — 변제금, DSR, 양도세, 연봉" autocomplete="off">
         </div>
         <div class="filter-tabs" role="group" aria-label="분류 선택">
           <button class="chip" data-filter="all" aria-pressed="true">전체</button>
           <button class="chip" data-filter="debt" aria-pressed="false">법률·회생</button>
           <button class="chip" data-filter="loan" aria-pressed="false">대출·부동산</button>
-          <button class="chip" data-filter="work" aria-pressed="false">근로·퇴직</button>
+          <button class="chip" data-filter="tax" aria-pressed="false">세금·중개</button>
+          <button class="chip" data-filter="work" aria-pressed="false">근로·소득</button>
         </div>
       </div>
     </div>
@@ -78,7 +79,7 @@
     <section class="directory" id="tools" aria-labelledby="dir-title">
       <div class="dir-head">
         <h2 id="dir-title">계산기 목록</h2>
-        <span class="dir-count" id="hub-count">3개 도구</span>
+        <span class="dir-count" id="hub-count">7개 도구</span>
       </div>
 
       <div class="dir-cols" id="hub-grid">
@@ -101,12 +102,38 @@
               <span class="row-desc">연소득과 기존 대출, 신규 주택담보대출 조건으로 DSR 비율, 월 상환액, 총 이자, 40% 기준 남은 한도를 계산합니다.</span>
               <span class="row-foot"><span class="row-meta">40% 규제선 함께 표시</span><span class="row-go">계산하기 →</span></span>
             </a>
+            <a class="dir-row" href="jeonse-interest/" data-tool data-cat="loan" data-keywords="전세대출 이자 전월세 전환율 월세 보증금 법정 상한 5.25% 전세 월세 비교">
+              <span class="row-title">전세대출 이자 · 전월세 전환 계산기</span>
+              <span class="row-desc">전세보증금과 대출금리로 월 이자를 계산하고, 월세 조건의 전환율이 법정 상한을 넘는지, 어느 쪽이 유리한지 비교합니다.</span>
+              <span class="row-foot"><span class="row-meta">법정 상한 기준금리+2%</span><span class="row-go">계산하기 →</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="dir-group" data-group="tax">
+          <h3>세금·중개</h3>
+          <div class="dir-list">
+            <a class="dir-row" href="transfer-tax/" data-tool data-cat="tax" data-keywords="양도소득세 양도세 장기보유특별공제 1세대 1주택 비과세 12억 고가주택 안분 누진세율 45%">
+              <span class="row-title">부동산 양도소득세 간이 계산기</span>
+              <span class="row-desc">양도가액·취득가액·필요경비와 보유·거주기간으로 양도차익, 장기보유특별공제(최대 80%), 기본공제, 누진세율 세액을 계산합니다.</span>
+              <span class="row-foot"><span class="row-meta">1세대 1주택 12억 비과세 반영</span><span class="row-go">계산하기 →</span></span>
+            </a>
+            <a class="dir-row" href="brokerage-fee/" data-tool data-cat="tax" data-keywords="중개보수 복비 부동산 수수료 상한요율 한도액 오피스텔 토지 상가 부가세">
+              <span class="row-title">부동산 중개보수(복비) 계산기</span>
+              <span class="row-desc">주택·오피스텔·토지와 매매·임대차 조건으로 법정 상한요율과 한도액을 적용한 중개보수, 부가세 포함 총액을 계산합니다.</span>
+              <span class="row-foot"><span class="row-meta">2021.10.19 시행 요율표</span><span class="row-go">계산하기 →</span></span>
+            </a>
           </div>
         </section>
 
         <section class="dir-group" data-group="work">
-          <h3>근로·퇴직</h3>
+          <h3>근로·소득</h3>
           <div class="dir-list">
+            <a class="dir-row" href="salary/" data-tool data-cat="work" data-keywords="연봉 실수령액 월급 4대보험 국민연금 건강보험 장기요양 고용보험 소득세 지방소득세 부양가족">
+              <span class="row-title">2026 연봉 실수령액 계산기</span>
+              <span class="row-desc">연봉과 비과세액, 부양가족 수로 국민연금·건강보험·장기요양·고용보험과 소득세를 계산해 월 실수령액과 공제 명세를 보여 줍니다.</span>
+              <span class="row-foot"><span class="row-meta">2026년 요율 4.75% · 7.19%</span><span class="row-go">계산하기 →</span></span>
+            </a>
             <a class="dir-row" href="severance/" data-tool data-cat="work" data-keywords="퇴직금 실업급여 구직급여 평균임금 소정급여일수 퇴사 노무">
               <span class="row-title">퇴직금 · 실업급여 계산기</span>
               <span class="row-desc">입사일·퇴사일과 최근 3개월 급여로 퇴직금과 1일 구직급여액, 예상 수급일수와 총 수령액을 계산합니다.</span>
@@ -119,23 +146,8 @@
           <h3>준비 중</h3>
           <div class="dir-list">
             <div class="dir-row soon">
-              <span class="row-title">연봉 실수령액 계산기</span>
-              <span class="row-desc">공제 항목과 부양가족 수에 따른 월 실수령액</span>
-              <span class="row-foot"><span class="row-meta">기준 자료 확인 중</span></span>
-            </div>
-            <div class="dir-row soon">
-              <span class="row-title">양도소득세 계산기</span>
-              <span class="row-desc">보유·거주 기간과 조정대상지역 여부에 따른 세액</span>
-              <span class="row-foot"><span class="row-meta">기준 자료 확인 중</span></span>
-            </div>
-            <div class="dir-row soon">
               <span class="row-title">주휴수당 · 연차수당 계산기</span>
               <span class="row-desc">근로시간과 근무일수 기준 수당 산정</span>
-              <span class="row-foot"><span class="row-meta">기준 자료 확인 중</span></span>
-            </div>
-            <div class="dir-row soon">
-              <span class="row-title">전세대출 이자 계산기</span>
-              <span class="row-desc">보증금·금리·기간별 월 이자와 총 이자</span>
               <span class="row-foot"><span class="row-meta">기준 자료 확인 중</span></span>
             </div>
           </div>
@@ -209,9 +221,13 @@
       <div>
         <h4>계산기</h4>
         <ul>
-          <li><a href="rehab/">개인회생 변제금</a></li>
-          <li><a href="dsr/">부동산 DSR</a></li>
-          <li><a href="severance/">퇴직금·실업급여</a></li>
+          <li><a href="./../rehab//">개인회생 변제금</a></li>
+          <li><a href="./../dsr//">부동산 DSR</a></li>
+          <li><a href="./../jeonse-interest//">전세대출 이자</a></li>
+          <li><a href="./../transfer-tax//">양도소득세</a></li>
+          <li><a href="./../brokerage-fee//">중개보수</a></li>
+          <li><a href="./../salary//">연봉 실수령액</a></li>
+          <li><a href="./../severance//">퇴직금·실업급여</a></li>
         </ul>
       </div>
       <div>

@@ -86,7 +86,7 @@
     var assets = K.parse(el.assets.value);
     var exempt = K.parse(el.exempt.value);
 
-    var living = Math.floor((MEDIAN_2026[family] || MEDIAN_2026[7]) * 0.6);
+    var living = Math.round((MEDIAN_2026[family] || MEDIAN_2026[7]) * 0.6);
     var available = Math.max(0, income - living);
     var liquidation = Math.max(0, assets - exempt);
     var debtTotal = unsecured + secured;

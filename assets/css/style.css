@@ -196,7 +196,7 @@ section.block { padding: 46px 0; }
   position: absolute; right: 13px; top: 50%; transform: translateY(-50%);
   font-size: .84rem; color: var(--muted-2); font-weight: 600; pointer-events: none;
 }
-input[type="text"], input[type="number"], input[type="date"], select, textarea {
+input[type="text"], input[type="number"], input[type="date"], input[data-money], select, textarea {
   width: 100%; height: 46px; padding: 0 13px;
   border: 1px solid var(--line-strong); border-radius: var(--radius-sm);
   background: #fff; font: inherit; font-size: .97rem; color: var(--ink);

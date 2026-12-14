@@ -62,7 +62,7 @@
   K.bindMoneyInputs(form);
 
   /* 10원 단위 절사 (보험료·원천징수 실무) */
-  function floor10(n) { return Math.floor(n / 10) * 10; }
+  function floor10(n) { return Math.floor(n / 10 + 1e-6) * 10; }
 
   /* 근로소득공제 (소득세법 제47조) */
   function earnedIncomeDeduction(gross) {

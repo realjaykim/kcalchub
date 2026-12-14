@@ -107,6 +107,13 @@
         card.style.display = visible ? '' : 'none';
         if (visible) shown++;
       });
+      /* 분류 블록: 보이는 계산기가 없는 묶음은 접는다 */
+      Array.prototype.forEach.call(document.querySelectorAll('.dir-group'), function (group) {
+        var rows = group.querySelectorAll('[data-tool]');
+        if (!rows.length) { group.hidden = false; return; }
+        var any = Array.prototype.some.call(rows, function (r) { return r.style.display !== 'none'; });
+        group.hidden = !any;
+      });
       if (empty) empty.style.display = shown ? 'none' : 'block';
       if (count) count.textContent = shown + '개 도구';
     }

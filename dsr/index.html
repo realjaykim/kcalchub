@@ -15,9 +15,9 @@
 <meta property="og:description" content="DSR 비율과 40% 규제선, 월 상환액, 총 이자, 남은 한도를 한 번에 계산합니다.">
 <meta property="og:url" content="https://realjaykim.github.io/kcalchub/dsr/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#0f2942">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=3">
+<link rel="stylesheet" href="../assets/css/style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,7 +74,7 @@
 
 <header class="site-header">
   <div class="container inner">
-    <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="../#tools">계산기</a>
       <a href="./" aria-current="page">DSR</a>
@@ -98,6 +98,7 @@
           <h2>대출 조건 입력</h2>
           <span class="hint">연 단위</span>
         </div>
+        <div class="panel-body">
 
         <div class="field">
           <label for="income">연소득 (세전)</label>
@@ -152,20 +153,21 @@
 
         <div class="btn-row">
           <button class="btn" type="submit">DSR 계산하기</button>
-          <button class="btn secondary" type="reset" id="dsr-reset" style="width:auto;padding:0 18px">초기화</button>
+          <button class="btn secondary" type="reset" id="dsr-reset" style="width:auto;padding:0 14px">초기화</button>
+        </div>
         </div>
       </form>
 
-      <div class="panel" aria-live="polite">
-        <div class="panel-title">
+      <div class="result-panel" aria-live="polite">
+        <div class="result-head">
           <h2>예상 결과</h2>
-          <span class="hint">자동 계산</span>
+          <span>자동 계산 · 참고치</span>
         </div>
 
-        <div class="result-hero">
-          <div class="rh-label">예상 DSR (총부채원리금상환비율)</div>
-          <div class="rh-value" id="r-dsr">—</div>
-          <div class="rh-sub" id="r-dsr-sub">연간 원리금 상환액 — / 연소득 —</div>
+        <div class="summary-box">
+          <div class="summary-label">예상 DSR (총부채원리금상환비율)</div>
+          <div class="summary-value" id="r-dsr">—</div>
+          <div class="summary-sub" id="r-dsr-sub">연간 원리금 상환액 — / 연소득 —</div>
           <div class="badge ok" id="r-badge">규제선 이내</div>
         </div>
 
@@ -181,41 +183,31 @@
           <div class="gauge-legend"><span>0%</span><span>20%</span><span>40%</span><span>60%</span></div>
         </div>
 
-        <div class="stat-grid">
-          <div class="stat">
-            <div class="k">신규 대출 월 상환액</div>
-            <div class="v" id="r-monthly">—</div>
-            <div class="s" id="r-monthly-sub">첫 달 기준</div>
-          </div>
-          <div class="stat">
-            <div class="k">신규 대출 총 이자</div>
-            <div class="v" id="r-interest">—</div>
-            <div class="s">만기까지 합계</div>
-          </div>
-          <div class="stat">
-            <div class="k">신규 연간 원리금</div>
-            <div class="v" id="r-annual">—</div>
-            <div class="s">DSR 산정 기준</div>
-          </div>
-          <div class="stat">
-            <div class="k">40%까지 남은 한도</div>
-            <div class="v" id="r-room">—</div>
-            <div class="s">추가 대출 여력</div>
-          </div>
-        </div>
+        <table class="spec-table">
+          <caption>주요 지표</caption>
+          <tbody>
+            <tr><th scope="row">신규 대출 월 상환액</th><td><span id="r-monthly">—</span><span class="cell-note" id="r-monthly-sub">첫 달 기준</span></td></tr>
+            <tr><th scope="row">신규 대출 총 이자 (만기까지)</th><td id="r-interest">—</td></tr>
+            <tr><th scope="row">신규 연간 원리금 (DSR 산정 기준)</th><td id="r-annual">—</td></tr>
+            <tr><th scope="row">40%까지 남은 한도</th><td id="r-room">—</td></tr>
+          </tbody>
+        </table>
 
-        <div class="detail-list">
-          <div class="detail-row"><span class="k">연소득</span><span class="v" id="d-income">—</span></div>
-          <div class="detail-row"><span class="k">기존 대출 연간 원리금</span><span class="v" id="d-existing">—</span></div>
-          <div class="detail-row"><span class="k">신규 대출 연간 원리금</span><span class="v" id="d-new">—</span></div>
-          <div class="detail-row"><span class="k">신규 대출 총 상환액 (원금+이자)</span><span class="v" id="d-total">—</span></div>
-          <div class="detail-row"><span class="k">40% 기준 가능한 신규 대출액</span><span class="v" id="d-maxloan">—</span></div>
-          <div class="detail-row total"><span class="k">규제선까지 여유 (DSR 40% 기준)</span><span class="v" id="d-room">—</span></div>
-        </div>
+        <table class="spec-table">
+          <caption>산출 내역</caption>
+          <tbody>
+            <tr><th scope="row">연소득</th><td id="d-income">—</td></tr>
+            <tr><th scope="row">기존 대출 연간 원리금</th><td id="d-existing">—</td></tr>
+            <tr><th scope="row">신규 대출 연간 원리금</th><td id="d-new">—</td></tr>
+            <tr><th scope="row">신규 대출 총 상환액 (원금+이자)</th><td id="d-total">—</td></tr>
+            <tr><th scope="row">40% 기준 가능한 신규 대출액</th><td id="d-maxloan">—</td></tr>
+            <tr class="total"><th scope="row">규제선까지 여유 (DSR 40% 기준)</th><td id="d-room">—</td></tr>
+          </tbody>
+        </table>
 
         <div class="note" id="r-warning" hidden></div>
         <div class="note info">
-          <span aria-hidden="true">ⓘ</span>
+          <span aria-hidden="true">※</span>
           <span>실제 심사에서는 스트레스 가산금리, 신용대출 만기 가정, 카드론·할부 등이 함께 반영되어 이 계산보다 DSR이 높게 나올 수 있습니다.</span>
         </div>
       </div>
@@ -287,8 +279,8 @@
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
-        <p style="max-width:26em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+        <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+        <p style="max-width:30em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
       </div>
       <div>
         <h4>계산기</h4>
@@ -314,7 +306,7 @@
   </div>
 </footer>
 
-<script src="../assets/js/common.js?v=2"></script>
-<script src="../assets/js/dsr.js?v=2"></script>
+<script src="../assets/js/common.js?v=3"></script>
+<script src="../assets/js/dsr.js?v=3"></script>
 </body>
 </html>

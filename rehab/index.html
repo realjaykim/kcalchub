@@ -15,9 +15,9 @@
 <meta property="og:description" content="소득·부양가족·채무·재산으로 예상 월 변제금과 총 변제율, 청산가치 보장 여부를 계산합니다.">
 <meta property="og:url" content="https://realjaykim.github.io/kcalchub/rehab/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#0f2942">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=3">
+<link rel="stylesheet" href="../assets/css/style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +79,7 @@
 
 <header class="site-header">
   <div class="container inner">
-    <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="../#tools">계산기</a>
       <a href="./" aria-current="page">개인회생</a>
@@ -103,6 +103,7 @@
           <h2>내 조건 입력</h2>
           <span class="hint">세후·월 기준</span>
         </div>
+        <div class="panel-body">
 
         <div class="field">
           <div class="label-row"><label for="income">월 소득 (세금·보험료 차감 후)</label></div>
@@ -165,14 +166,15 @@
 
         <div class="btn-row">
           <button class="btn" type="submit">변제금 계산하기</button>
-          <button class="btn secondary" type="reset" id="rehab-reset" style="width:auto;padding:0 18px">초기화</button>
+          <button class="btn secondary" type="reset" id="rehab-reset" style="width:auto;padding:0 14px">초기화</button>
+        </div>
         </div>
       </form>
 
-      <div class="panel" aria-live="polite" id="rehab-result">
-        <div class="panel-title">
+      <div class="result-panel" aria-live="polite" id="rehab-result">
+        <div class="result-head">
           <h2>예상 결과</h2>
-          <span class="hint">참고치 · 자동 계산</span>
+          <span>자동 계산 · 참고치</span>
         </div>
 
         <div class="plan-tabs" role="group" aria-label="변제기간 선택">
@@ -180,34 +182,11 @@
           <button type="button" id="tab-60" aria-pressed="false" data-months="60">60개월 (5년)</button>
         </div>
 
-        <div class="result-hero">
-          <div class="rh-label">예상 월 변제금 <span id="plan-label">36개월</span></div>
-          <div class="rh-value" id="r-monthly">—</div>
-          <div class="rh-sub" id="r-sub">총 변제액 — · 변제율 —</div>
+        <div class="summary-box">
+          <div class="summary-label">예상 월 변제금 · <span id="plan-label">36개월</span> 기준</div>
+          <div class="summary-value" id="r-monthly">—</div>
+          <div class="summary-sub" id="r-sub">총 변제액 — · 변제율 —</div>
           <div class="badge ok" id="r-badge">청산가치 보장</div>
-        </div>
-
-        <div class="stat-grid">
-          <div class="stat">
-            <div class="k">총 변제액</div>
-            <div class="v" id="r-total">—</div>
-            <div class="s" id="r-total-sub">36개월 기준</div>
-          </div>
-          <div class="stat">
-            <div class="k">총 변제율</div>
-            <div class="v" id="r-rate">—</div>
-            <div class="s">전체 채무 대비</div>
-          </div>
-          <div class="stat">
-            <div class="k">면책 예상액</div>
-            <div class="v" id="r-discharge">—</div>
-            <div class="s">채무 − 총 변제액</div>
-          </div>
-          <div class="stat">
-            <div class="k">월 가용소득</div>
-            <div class="v" id="r-available">—</div>
-            <div class="s">소득 − 생계비</div>
-          </div>
         </div>
 
         <div class="gauge">
@@ -221,20 +200,33 @@
           <div class="gauge-legend"><span>0%</span><span>50%</span><span>100%</span></div>
         </div>
 
-        <div class="detail-list">
-          <div class="detail-row"><span class="k">2026년 인정 생계비 (중위소득 60%)</span><span class="v" id="d-living">—</span></div>
-          <div class="detail-row"><span class="k">월 가용소득</span><span class="v" id="d-available">—</span></div>
-          <div class="detail-row"><span class="k">채무 합계 (담보+무담보)</span><span class="v" id="d-debt">—</span></div>
-          <div class="detail-row"><span class="k">청산가치 (재산 − 면제재산)</span><span class="v" id="d-liquidation">—</span></div>
-          <div class="detail-row"><span class="k">청산가치 기준 월 변제금 (36개월)</span><span class="v" id="d-liq-36">—</span></div>
-          <div class="detail-row"><span class="k">청산가치 기준 월 변제금 (60개월)</span><span class="v" id="d-liq-60">—</span></div>
-          <div class="detail-row"><span class="k">법정 최저변제액 (3년 총액)</span><span class="v" id="d-minpay">—</span></div>
-          <div class="detail-row total"><span class="k">무담보 채무 기준 변제율</span><span class="v" id="d-unsec-rate">—</span></div>
-        </div>
+        <table class="spec-table">
+          <caption>주요 지표</caption>
+          <tbody>
+            <tr><th scope="row">총 변제액</th><td><span id="r-total">—</span><span class="cell-note" id="r-total-sub">36개월 기준</span></td></tr>
+            <tr><th scope="row">총 변제율 (전체 채무 대비)</th><td id="r-rate">—</td></tr>
+            <tr><th scope="row">면책 예상액 (채무 − 총 변제액)</th><td id="r-discharge">—</td></tr>
+            <tr><th scope="row">월 가용소득 (소득 − 생계비)</th><td id="r-available">—</td></tr>
+          </tbody>
+        </table>
+
+        <table class="spec-table">
+          <caption>산출 내역</caption>
+          <tbody>
+            <tr><th scope="row">2026년 인정 생계비 (중위소득 60%)</th><td id="d-living">—</td></tr>
+            <tr><th scope="row">월 가용소득</th><td id="d-available">—</td></tr>
+            <tr><th scope="row">채무 합계 (담보+무담보)</th><td id="d-debt">—</td></tr>
+            <tr><th scope="row">청산가치 (재산 − 면제재산)</th><td id="d-liquidation">—</td></tr>
+            <tr><th scope="row">청산가치 기준 월 변제금 (36개월)</th><td id="d-liq-36">—</td></tr>
+            <tr><th scope="row">청산가치 기준 월 변제금 (60개월)</th><td id="d-liq-60">—</td></tr>
+            <tr><th scope="row">법정 최저변제액 (3년 총액)</th><td id="d-minpay">—</td></tr>
+            <tr class="total"><th scope="row">무담보 채무 기준 변제율</th><td id="d-unsec-rate">—</td></tr>
+          </tbody>
+        </table>
 
         <div class="note" id="r-warning" hidden></div>
         <div class="note info">
-          <span aria-hidden="true">ⓘ</span>
+          <span aria-hidden="true">※</span>
           <span>실제 변제금은 관할 법원 실무, 추가 생계비 인정, 재산 평가, 회생위원 보수에 따라 달라집니다. 이 결과는 구조를 이해하기 위한 참고치입니다.</span>
         </div>
       </div>
@@ -331,8 +323,8 @@
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
-        <p style="max-width:26em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+        <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+        <p style="max-width:30em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
       </div>
       <div>
         <h4>계산기</h4>
@@ -358,7 +350,7 @@
   </div>
 </footer>
 
-<script src="../assets/js/common.js?v=2"></script>
-<script src="../assets/js/rehab.js?v=3"></script>
+<script src="../assets/js/common.js?v=3"></script>
+<script src="../assets/js/rehab.js?v=4"></script>
 </body>
 </html>

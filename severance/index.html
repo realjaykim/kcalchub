@@ -15,9 +15,9 @@
 <meta property="og:description" content="평균임금으로 퇴직금과 1일 구직급여, 예상 수급일수를 한 번에 계산합니다.">
 <meta property="og:url" content="https://realjaykim.github.io/kcalchub/severance/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#0f2942">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=3">
+<link rel="stylesheet" href="../assets/css/style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +79,7 @@
 
 <header class="site-header">
   <div class="container inner">
-    <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="../#tools">계산기</a>
       <a href="./" aria-current="page">퇴직금</a>
@@ -103,6 +103,7 @@
           <h2>근무·급여 정보</h2>
           <span class="hint">세전 기준</span>
         </div>
+        <div class="panel-body">
 
         <div class="field-row">
           <div class="field">
@@ -145,60 +146,51 @@
 
         <div class="btn-row">
           <button class="btn" type="submit">계산하기</button>
-          <button class="btn secondary" type="reset" id="sev-reset" style="width:auto;padding:0 18px">초기화</button>
+          <button class="btn secondary" type="reset" id="sev-reset" style="width:auto;padding:0 14px">초기화</button>
+        </div>
         </div>
       </form>
 
-      <div class="panel" aria-live="polite">
-        <div class="panel-title">
+      <div class="result-panel" aria-live="polite">
+        <div class="result-head">
           <h2>예상 결과</h2>
-          <span class="hint">자동 계산</span>
+          <span>자동 계산 · 참고치</span>
         </div>
 
-        <div class="result-hero">
-          <div class="rh-label">예상 퇴직금 (세전)</div>
-          <div class="rh-value" id="r-sev">—</div>
-          <div class="rh-sub" id="r-sev-sub">1일 평균임금 — · 재직 —</div>
+        <div class="summary-box">
+          <div class="summary-label">예상 퇴직금 (세전)</div>
+          <div class="summary-value" id="r-sev">—</div>
+          <div class="summary-sub" id="r-sev-sub">1일 평균임금 — · 재직 —</div>
           <div class="badge ok" id="r-badge">퇴직금 지급 대상</div>
         </div>
 
-        <div class="stat-grid">
-          <div class="stat">
-            <div class="k">1일 평균임금</div>
-            <div class="v" id="r-avg">—</div>
-            <div class="s">3개월 임금 ÷ 총일수</div>
-          </div>
-          <div class="stat">
-            <div class="k">1일 구직급여액</div>
-            <div class="v" id="r-daily">—</div>
-            <div class="s" id="r-daily-sub">평균임금의 60%</div>
-          </div>
-          <div class="stat">
-            <div class="k">예상 수급일수</div>
-            <div class="v" id="r-days">—</div>
-            <div class="s" id="r-days-sub">가입기간 기준</div>
-          </div>
-          <div class="stat">
-            <div class="k">실업급여 총액</div>
-            <div class="v" id="r-total">—</div>
-            <div class="s">1일액 × 수급일수</div>
-          </div>
-        </div>
+        <table class="spec-table">
+          <caption>주요 지표</caption>
+          <tbody>
+            <tr><th scope="row">1일 평균임금</th><td id="r-avg">—</td></tr>
+            <tr><th scope="row">1일 구직급여액</th><td><span id="r-daily">—</span><span class="cell-note" id="r-daily-sub">평균임금의 60%</span></td></tr>
+            <tr><th scope="row">예상 수급일수</th><td><span id="r-days">—</span><span class="cell-note" id="r-days-sub">가입기간 기준</span></td></tr>
+            <tr><th scope="row">실업급여 총액</th><td id="r-total">—</td></tr>
+          </tbody>
+        </table>
 
-        <div class="detail-list">
-          <div class="detail-row"><span class="k">재직일수</span><span class="v" id="d-days">—</span></div>
-          <div class="detail-row"><span class="k">3개월 임금 총액 (급여+상여)</span><span class="v" id="d-wage">—</span></div>
-          <div class="detail-row"><span class="k">3개월 총일수 (평균임금 산정 기간)</span><span class="v" id="d-period">—</span></div>
-          <div class="detail-row"><span class="k">1일 평균임금</span><span class="v" id="d-avg">—</span></div>
-          <div class="detail-row"><span class="k">퇴직금 (평균임금 × 30 × 재직일수/365)</span><span class="v" id="d-sev">—</span></div>
-          <div class="detail-row"><span class="k">실업급여 1일액 (2026년 상·하한 적용)</span><span class="v" id="d-daily">—</span></div>
-          <div class="detail-row"><span class="k">2026년 1일 상한 / 하한</span><span class="v">68,100원 / 66,048원</span></div>
-          <div class="detail-row total"><span class="k">실업급여 총 예상액 (세전)</span><span class="v" id="d-total">—</span></div>
-        </div>
+        <table class="spec-table">
+          <caption>산출 내역</caption>
+          <tbody>
+            <tr><th scope="row">재직일수</th><td id="d-days">—</td></tr>
+            <tr><th scope="row">3개월 임금 총액 (급여+상여)</th><td id="d-wage">—</td></tr>
+            <tr><th scope="row">3개월 총일수 (평균임금 산정 기간)</th><td id="d-period">—</td></tr>
+            <tr><th scope="row">1일 평균임금</th><td id="d-avg">—</td></tr>
+            <tr><th scope="row">퇴직금 (평균임금 × 30 × 재직일수/365)</th><td id="d-sev">—</td></tr>
+            <tr><th scope="row">실업급여 1일액 (2026년 상·하한 적용)</th><td id="d-daily">—</td></tr>
+            <tr><th scope="row">2026년 1일 상한 / 하한</th><td>68,100원 / 66,048원</td></tr>
+            <tr class="total"><th scope="row">실업급여 총 예상액 (세전)</th><td id="d-total">—</td></tr>
+          </tbody>
+        </table>
 
         <div class="note" id="r-warning" hidden></div>
         <div class="note info">
-          <span aria-hidden="true">ⓘ</span>
+          <span aria-hidden="true">※</span>
           <span>퇴직금은 세전 금액이며 퇴직소득세·지방소득세는 별도입니다. 실업급여는 이직 후 12개월 안에 신청해야 하고, 7일의 대기기간이 있습니다.</span>
         </div>
       </div>
@@ -291,8 +283,8 @@
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
-        <p style="max-width:26em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+        <a class="brand" href="../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+        <p style="max-width:30em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
       </div>
       <div>
         <h4>계산기</h4>
@@ -318,7 +310,7 @@
   </div>
 </footer>
 
-<script src="../assets/js/common.js?v=2"></script>
-<script src="../assets/js/severance.js?v=2"></script>
+<script src="../assets/js/common.js?v=3"></script>
+<script src="../assets/js/severance.js?v=3"></script>
 </body>
 </html>

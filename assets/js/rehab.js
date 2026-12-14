@@ -128,7 +128,7 @@
 
     out.ratePct.textContent = K.pct(p.rate);
     out.gauge.style.width = Math.min(100, Math.max(0, p.rate)) + '%';
-    out.gauge.className = 'gauge-fill' + (p.rate >= 70 ? '' : p.rate >= 40 ? ' warn' : ' danger');
+    out.gauge.className = 'gauge-fill';
 
     if (p.meetsLiq) {
       out.badge.className = 'badge ok';

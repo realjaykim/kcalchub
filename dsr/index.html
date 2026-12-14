@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSR 계산기 2026 | 부동산 대출 월 상환액·총 이자 계산 | KCalcHub</title>
+<meta name="description" content="연소득과 기존 대출 원리금, 신규 주담대 금액·금리·만기·상환방식을 입력하면 DSR 비율(40% 규제선)과 월 상환액, 총 이자, 남은 대출 한도를 바로 계산합니다. 2026년 기준.">
+<meta name="keywords" content="DSR 계산기, 총부채원리금상환비율, 주담대 한도, 원리금균등, 원금균등, 40% 규제">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://realjaykim.github.io/kcalchub/dsr/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCalcHub">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부동산 대출 DSR · 월 상환액 계산기">
+<meta property="og:description" content="DSR 비율과 40% 규제선, 월 상환액, 총 이자, 남은 한도를 한 번에 계산합니다.">
+<meta property="og:url" content="https://realjaykim.github.io/kcalchub/dsr/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "부동산 대출 DSR · 월 상환액 계산기",
+      "url": "https://realjaykim.github.io/kcalchub/dsr/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko-KR",
+      "description": "연소득과 기존 대출, 신규 주택담보대출 조건으로 DSR 비율, 월 상환액, 총 이자, 40% 기준 남은 한도를 계산합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://realjaykim.github.io/kcalchub/" },
+        { "@type": "ListItem", "position": 2, "name": "DSR 계산기", "item": "https://realjaykim.github.io/kcalchub/dsr/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "DSR은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "DSR(총부채원리금상환비율)은 모든 대출의 1년치 원금과 이자 상환액을 연소득으로 나눈 비율입니다. 예를 들어 연소득 5,000만 원에 연간 원리금 상환액이 2,000만 원이면 DSR은 40%입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "DSR 40% 규제선은 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "금융당국은 차주별 DSR을 40% 이내로 관리하도록 은행권에 요구하고 있습니다. 다만 적용 비율과 예외는 지역·주택 가격·대출 종류·기관에 따라 달라질 수 있어, 실제 한도는 취급 기관의 심사 기준으로 확인해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "원리금균등과 원금균등은 어떻게 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "원리금균등은 매달 갚는 총액(원금+이자)이 같고, 원금균등은 원금을 매달 똑같이 나눠 갚아 초기 상환액이 많고 갈수록 줄어듭니다. 총 이자는 원금균등이 적지만 초기 부담이 크며, DSR 심사에서는 보통 첫해 상환액이 큰 원금균등이 불리하게 계산될 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "스트레스 DSR이란 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "실제 금리에 가산금리(스트레스 금리)를 더해 DSR을 산정하는 제도입니다. 금리가 오르는 상황을 가정해 한도를 보수적으로 계산하기 위한 것으로, 가산 수준과 적용 시점은 규제 단계와 지역에 따라 달라집니다. 이 계산기는 가산 전 기본 DSR을 보여 주므로 실제 심사 결과는 더 높게 나올 수 있습니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#tools">계산기</a>
+      <a href="./" aria-current="page">DSR</a>
+      <a href="../about/">소개</a>
+      <a href="../contact/">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <div class="page-head">
+      <nav class="breadcrumb" aria-label="위치"><a href="../">홈</a><span>/</span>DSR 계산기</nav>
+      <h1>부동산 대출 DSR · 월 상환액 계산기</h1>
+      <p class="lead">연소득과 기존 대출, 신규 주택담보대출 조건을 넣으면 DSR 비율과 40% 규제선, 월 상환액과 총 이자, 규제선까지 남은 대출 한도를 계산합니다.</p>
+    </div>
+
+    <div class="calc-layout">
+      <form class="panel" id="dsr-form" novalidate>
+        <div class="panel-title">
+          <h2>대출 조건 입력</h2>
+          <span class="hint">연 단위</span>
+        </div>
+
+        <div class="field">
+          <label for="income">연소득 (세전)</label>
+          <div class="input-wrap">
+            <input id="income" data-money inputmode="numeric" value="60,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">근로소득은 총급여 기준, 사업소득은 소득금액 기준으로 넣습니다.</span>
+        </div>
+
+        <div class="field">
+          <label for="existing">기존 대출 연간 원리금 상환액</label>
+          <div class="input-wrap">
+            <input id="existing" data-money inputmode="numeric" value="6,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">신용대출·자동차할부 등 기존 대출의 1년치 원금+이자 합계. 없으면 0.</span>
+        </div>
+
+        <div class="field">
+          <label for="principal">신규 대출 금액</label>
+          <div class="input-wrap">
+            <input id="principal" data-money inputmode="numeric" value="400,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="rate">금리 (연)</label>
+            <div class="input-wrap">
+              <input id="rate" type="number" step="0.01" min="0" max="30" value="4.2" autocomplete="off">
+              <span class="unit">%</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="years">만기</label>
+            <div class="input-wrap">
+              <input id="years" type="number" step="1" min="1" max="50" value="30" autocomplete="off">
+              <span class="unit">년</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label id="method-label">상환방식</label>
+          <div class="seg" data-name="method" role="group" aria-labelledby="method-label">
+            <button type="button" data-value="annuity" aria-pressed="true">원리금균등</button>
+            <button type="button" data-value="principal" aria-pressed="false">원금균등</button>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" type="submit">DSR 계산하기</button>
+          <button class="btn secondary" type="reset" id="dsr-reset" style="width:auto;padding:0 18px">초기화</button>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite">
+        <div class="panel-title">
+          <h2>예상 결과</h2>
+          <span class="hint">자동 계산</span>
+        </div>
+
+        <div class="result-hero">
+          <div class="rh-label">예상 DSR (총부채원리금상환비율)</div>
+          <div class="rh-value" id="r-dsr">—</div>
+          <div class="rh-sub" id="r-dsr-sub">연간 원리금 상환액 — / 연소득 —</div>
+          <div class="badge ok" id="r-badge">규제선 이내</div>
+        </div>
+
+        <div class="gauge">
+          <div class="gauge-top">
+            <span>40% 규제선 대비</span>
+            <span class="pct" id="r-gauge-label">—</span>
+          </div>
+          <div class="gauge-bar">
+            <div class="gauge-mark" id="r-mark" style="left:66.67%"><span>40%</span></div>
+            <div class="gauge-fill" id="r-gauge"></div>
+          </div>
+          <div class="gauge-legend"><span>0%</span><span>20%</span><span>40%</span><span>60%</span></div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <div class="k">신규 대출 월 상환액</div>
+            <div class="v" id="r-monthly">—</div>
+            <div class="s" id="r-monthly-sub">첫 달 기준</div>
+          </div>
+          <div class="stat">
+            <div class="k">신규 대출 총 이자</div>
+            <div class="v" id="r-interest">—</div>
+            <div class="s">만기까지 합계</div>
+          </div>
+          <div class="stat">
+            <div class="k">신규 연간 원리금</div>
+            <div class="v" id="r-annual">—</div>
+            <div class="s">DSR 산정 기준</div>
+          </div>
+          <div class="stat">
+            <div class="k">40%까지 남은 한도</div>
+            <div class="v" id="r-room">—</div>
+            <div class="s">추가 대출 여력</div>
+          </div>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-row"><span class="k">연소득</span><span class="v" id="d-income">—</span></div>
+          <div class="detail-row"><span class="k">기존 대출 연간 원리금</span><span class="v" id="d-existing">—</span></div>
+          <div class="detail-row"><span class="k">신규 대출 연간 원리금</span><span class="v" id="d-new">—</span></div>
+          <div class="detail-row"><span class="k">신규 대출 총 상환액 (원금+이자)</span><span class="v" id="d-total">—</span></div>
+          <div class="detail-row"><span class="k">40% 기준 가능한 신규 대출액</span><span class="v" id="d-maxloan">—</span></div>
+          <div class="detail-row total"><span class="k">규제선까지 여유 (DSR 40% 기준)</span><span class="v" id="d-room">—</span></div>
+        </div>
+
+        <div class="note" id="r-warning" hidden></div>
+        <div class="note info">
+          <span aria-hidden="true">ⓘ</span>
+          <span>실제 심사에서는 스트레스 가산금리, 신용대출 만기 가정, 카드론·할부 등이 함께 반영되어 이 계산보다 DSR이 높게 나올 수 있습니다.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="prose" style="margin:20px 0 0">
+      <h2 id="what">DSR(총부채원리금상환비율)이란</h2>
+      <p>DSR은 <strong>모든 대출의 1년치 원금과 이자 상환액이 연소득에서 차지하는 비율</strong>입니다. 주택담보대출만 보던 DTI와 달리 신용대출·자동차할부·카드론까지 합산하기 때문에, 같은 소득이라도 기존 대출이 많으면 새 대출 한도가 크게 줄어듭니다.</p>
+      <p>금융당국은 차주별 DSR을 40% 이내로 관리하도록 하고 있고, 은행권은 이를 기준으로 한도를 산정합니다. 다만 실제 적용 비율은 지역(투기과열지구 등), 주택 가격, 대출 종류, 취급 기관에 따라 달라지며, 정책대출이나 서민금융 상품에는 별도 기준이 적용됩니다.</p>
+
+      <h3>계산식</h3>
+      <div class="formula">
+        <span class="c">// DSR</span><br>
+        DSR = (기존 대출 연간 원리금 + 신규 대출 연간 원리금) ÷ 연소득 × 100<br><br>
+        <span class="c">// 원리금균등 — 매달 같은 금액</span><br>
+        월 상환액 = P × r ÷ (1 − (1 + r)<sup>−n</sup>)<br>
+        <span class="c">r = 연금리 ÷ 12, n = 만기 개월 수, P = 대출금액</span><br><br>
+        <span class="c">// 원금균등 — 원금을 매달 똑같이</span><br>
+        월 상환액(i번째 달) = P ÷ n + (P − P × (i−1) ÷ n) × r<br>
+        총 이자 = P × r × (n + 1) ÷ 2
+      </div>
+      <p>원금균등은 첫 달 상환액이 가장 크고 매달 줄어듭니다. DSR 산정에서는 보통 <strong>첫 1년간 실제로 갚는 원리금 합계</strong>를 연간 상환액으로 잡기 때문에, 원리금균등보다 DSR이 높게 계산됩니다. 이 계산기도 같은 방식으로 계산합니다.</p>
+
+      <h3>예시로 보면</h3>
+      <p>연소득 6,000만 원, 기존 대출 연간 원리금 600만 원, 신규 주담대 4억 원·연 4.2%·30년 원리금균등 조건이라면 신규 대출의 월 상환액은 약 195만 6천 원, 연간 원리금은 약 2,347만 원입니다. DSR은 (600만 + 2,347만) ÷ 6,000만 = <strong>약 49.1%</strong>로 40%를 넘습니다. 이 경우 한도를 줄이거나 만기를 늘려야 합니다.</p>
+
+      <h3>한도를 늘리는 방법</h3>
+      <ul>
+        <li><strong>만기 늘리기</strong> — 30년에서 40년으로 늘리면 월 상환액이 줄어 DSR이 낮아집니다. 다만 총 이자는 늘어납니다.</li>
+        <li><strong>기존 대출 정리</strong> — 신용대출을 먼저 갚으면 연간 원리금이 줄어 한도가 늘어납니다. 실제로 한도 계산 전에 신용대출을 상환하는 이유입니다.</li>
+        <li><strong>소득 증빙 보강</strong> — 상여·성과급, 사업소득, 임대소득 등이 소득으로 인정되면 DSR 분모가 커집니다.</li>
+        <li><strong>정책대출 검토</strong> — 보금자리론·디딤돌대출 등은 별도 DSR 기준이 적용될 수 있습니다.</li>
+      </ul>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>DSR 40%는 무조건 적용되나요?</summary>
+          <div class="a"><p>아니요. 40%는 은행권 차주별 DSR 관리 기준으로 안내되는 수치이고, 실제 적용은 지역과 주택 가격, 대출 종류, 기관 정책에 따라 달라집니다. 지방·저가 주택은 완화된 기준이, 투기과열지구는 더 엄격한 기준이 적용될 수 있습니다. 정책대출은 별도 기준을 씁니다.</p></div>
+        </details>
+        <details>
+          <summary>전세대출도 DSR에 포함되나요?</summary>
+          <div class="a"><p>주택담보대출과 신용대출은 포함됩니다. 전세자금대출은 취급 기관·상품에 따라 포함 여부와 산정 방식이 다르고, 보증기관의 보증 비율에 따라 반영되는 금액이 달라질 수 있습니다. 정확한 반영은 취급 은행에 확인하세요.</p></div>
+        </details>
+        <details>
+          <summary>원리금균등과 원금균등 중 무엇이 유리한가요?</summary>
+          <div class="a"><p>총 이자는 원금균등이 적지만 초기 상환 부담이 큽니다. 월 현금흐름이 빠듯하면 원리금균등이 무난하고, 여유가 있고 총 이자를 줄이고 싶다면 원금균등이 유리합니다. 다만 원금균등은 첫해 상환액이 커서 DSR 한도가 더 보수적으로 계산될 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>중도상환수수료도 계산에 들어가나요?</summary>
+          <div class="a"><p>이 계산기는 원금과 이자만 계산하며 중도상환수수료, 인지세, 근저당 설정비용 등 부대비용은 포함하지 않습니다. 실제 총비용은 금융기관의 상품설명서를 확인하세요.</p></div>
+        </details>
+        <details>
+          <summary>금리가 변동금리면 어떻게 계산하나요?</summary>
+          <div class="a"><p>이 계산기는 입력한 금리가 만기까지 유지된다고 가정합니다. 변동금리는 금리 상승 시 월 상환액과 DSR이 함께 올라가므로, 여유를 두고 상단 금리로도 한 번 계산해 보는 것이 안전합니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <div class="related">
+        <a href="../rehab/"><strong>개인회생 변제금 자가진단</strong><span>소득·채무·재산으로 변제금 계산</span></a>
+        <a href="../severance/"><strong>퇴직금·실업급여 계산기</strong><span>퇴직금과 구직급여 예상액</span></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+        <p style="max-width:26em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+      </div>
+      <div>
+        <h4>계산기</h4>
+        <ul>
+          <li><a href="../rehab/">개인회생 변제금</a></li>
+          <li><a href="../dsr/">부동산 DSR</a></li>
+          <li><a href="../severance/">퇴직금·실업급여</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>사이트</h4>
+        <ul>
+          <li><a href="../about/">소개</a></li>
+          <li><a href="../privacy/">개인정보처리방침</a></li>
+          <li><a href="../contact/">문의</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      KCalcHub의 모든 계산 결과는 공개된 기준값과 일반적인 산식에 따른 참고 자료이며, 법률·세무·금융 자문이 아닙니다. 실제 인가·심사·지급 금액은 관련 기관의 판단에 따르므로 중요한 결정 전에 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+      <div class="copy">© 2026 KCalcHub. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/dsr.js"></script>
+</body>
+</html>

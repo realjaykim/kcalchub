@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인회생 변제금 계산기 2026 | 월 변제금·변제율 자가진단 | KCalcHub</title>
+<meta name="description" content="월 소득, 부양가족 수, 담보·무담보 채무, 보유 재산을 입력하면 2026년 기준 중위소득 60% 생계비를 반영해 예상 월 변제금과 변제기간(36/60개월), 총 변제율, 청산가치 보장 여부를 바로 계산합니다.">
+<meta name="keywords" content="개인회생 변제금 계산기, 변제금 계산, 개인회생 생계비, 청산가치, 가용소득, 2026 기준중위소득">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://realjaykim.github.io/kcalchub/rehab/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCalcHub">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="개인회생 변제금 계산기 (2026년 기준)">
+<meta property="og:description" content="소득·부양가족·채무·재산으로 예상 월 변제금과 총 변제율, 청산가치 보장 여부를 계산합니다.">
+<meta property="og:url" content="https://realjaykim.github.io/kcalchub/rehab/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "개인회생 변제금 자가진단기",
+      "url": "https://realjaykim.github.io/kcalchub/rehab/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko-KR",
+      "description": "2026년 기준 중위소득 60% 생계비를 반영해 예상 월 변제금, 변제기간, 총 변제율, 청산가치 보장 여부를 계산하는 무료 도구입니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://realjaykim.github.io/kcalchub/" },
+        { "@type": "ListItem", "position": 2, "name": "개인회생 변제금 계산기", "item": "https://realjaykim.github.io/kcalchub/rehab/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "개인회생 변제금은 어떻게 정해지나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "월 소득에서 소득세·건강보험료 등 공제액과 법원이 인정하는 생계비를 뺀 가용소득이 기본이 됩니다. 여기에 3년 총변제액이 청산가치(파산 시 채권자가 배당받을 금액)보다 적으면 안 된다는 청산가치 보장 원칙이 더해져 월 변제금과 기간이 정해집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "생계비는 얼마로 인정되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "개인회생 실무에서는 신청 당시 기준 중위소득의 60%를 기본 생계비로 봅니다. 2026년 기준 1인 가구 1,538,543원, 2인 2,519,575원, 3인 3,215,422원, 4인 3,896,843원입니다. 주거비·교육비·의료비는 자료로 소명하면 추가로 인정받을 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "변제기간은 3년인가요, 5년인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "원칙은 3년(36개월)이고, 3년 총변제액이 청산가치에 미달하는 등 특별한 사정이 있으면 최장 5년(60개월)까지 늘릴 수 있습니다. 이 계산기는 36개월과 60개월을 함께 보여 주고, 청산가치를 채우는 쪽을 권장안으로 표시합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "재산이 있으면 변제금이 올라가나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 보유 재산의 처분가치가 청산가치가 되어 총변제액의 하한을 만듭니다. 재산이 많을수록 월 변제금이 올라가거나 변제기간이 늘어날 수 있습니다. 압류금지 재산이나 법원이 면제한 재산은 청산가치에서 빠집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과와 실제 인가 금액이 다를 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 실제 금액은 관할 법원의 실무, 인정되는 부양가족 수, 추가 생계비, 재산 평가액, 회생위원 보수 등에 따라 달라집니다. 이 계산기는 구조를 이해하기 위한 참고치이며 법률 자문이 아닙니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#tools">계산기</a>
+      <a href="./" aria-current="page">개인회생</a>
+      <a href="../about/">소개</a>
+      <a href="../contact/">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <div class="page-head">
+      <nav class="breadcrumb" aria-label="위치"><a href="../">홈</a><span>/</span>개인회생 변제금 계산기</nav>
+      <h1>개인회생 변제금 자가진단기</h1>
+      <p class="lead">월 소득·부양가족 수·채무·재산으로 예상 월 변제금과 변제기간, 총 변제율, 청산가치 보장 여부를 계산합니다. 2026년 기준 중위소득 고시(보건복지부 고시 제2025-135호)의 생계비를 적용했습니다.</p>
+    </div>
+
+    <div class="calc-layout">
+      <form class="panel" id="rehab-form" novalidate>
+        <div class="panel-title">
+          <h2>내 조건 입력</h2>
+          <span class="hint">세후·월 기준</span>
+        </div>
+
+        <div class="field">
+          <div class="label-row"><label for="income">월 소득 (세금·보험료 차감 후)</label></div>
+          <div class="input-wrap">
+            <input id="income" data-money inputmode="numeric" value="2,500,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">실수령액 기준으로 넣으면 가용소득에 가깝습니다. 사업소득은 필요경비를 뺀 금액.</span>
+        </div>
+
+        <div class="field">
+          <label for="family">부양가족 수 (본인 포함)</label>
+          <select id="family">
+            <option value="1">1명 (본인만)</option>
+            <option value="2" selected>2명</option>
+            <option value="3">3명</option>
+            <option value="4">4명</option>
+            <option value="5">5명</option>
+            <option value="6">6명</option>
+            <option value="7">7명 이상</option>
+          </select>
+          <span class="hint">주민등록상 가구원이 아니라 법원이 인정하는 부양가족 수입니다. 소득 있는 배우자는 제외됩니다.</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="unsecured">무담보 채무</label>
+            <div class="input-wrap">
+              <input id="unsecured" data-money inputmode="numeric" value="60,000,000" autocomplete="off">
+              <span class="unit">원</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="secured">담보 채무</label>
+            <div class="input-wrap">
+              <input id="secured" data-money inputmode="numeric" value="0" autocomplete="off">
+              <span class="unit">원</span>
+            </div>
+          </div>
+        </div>
+        <span class="hint" style="display:block;margin-top:-8px;margin-bottom:14px">신용카드·대출·보증금 반환채무는 무담보, 담보가 설정된 대출은 담보 채무입니다.</span>
+
+        <div class="field">
+          <label for="assets">보유 재산 (처분가치)</label>
+          <div class="input-wrap">
+            <input id="assets" data-money inputmode="numeric" value="5,000,000" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">예금, 보험 해약환급금, 차량 시세, 전세보증금, 집 시세에서 대출을 뺀 금액 등.</span>
+        </div>
+
+        <div class="field">
+          <label for="exempt">면제·공제 재산</label>
+          <div class="input-wrap">
+            <input id="exempt" data-money inputmode="numeric" value="0" autocomplete="off">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">압류금지 재산, 법원이 면제한 재산, 소액임차보증금 등 청산가치에서 빠지는 금액.</span>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" type="submit">변제금 계산하기</button>
+          <button class="btn secondary" type="reset" id="rehab-reset" style="width:auto;padding:0 18px">초기화</button>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite" id="rehab-result">
+        <div class="panel-title">
+          <h2>예상 결과</h2>
+          <span class="hint">참고치 · 자동 계산</span>
+        </div>
+
+        <div class="plan-tabs" role="group" aria-label="변제기간 선택">
+          <button type="button" id="tab-36" aria-pressed="true" data-months="36">36개월 (3년)</button>
+          <button type="button" id="tab-60" aria-pressed="false" data-months="60">60개월 (5년)</button>
+        </div>
+
+        <div class="result-hero">
+          <div class="rh-label">예상 월 변제금 <span id="plan-label">36개월</span></div>
+          <div class="rh-value" id="r-monthly">—</div>
+          <div class="rh-sub" id="r-sub">총 변제액 — · 변제율 —</div>
+          <div class="badge ok" id="r-badge">청산가치 보장</div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <div class="k">총 변제액</div>
+            <div class="v" id="r-total">—</div>
+            <div class="s" id="r-total-sub">36개월 기준</div>
+          </div>
+          <div class="stat">
+            <div class="k">총 변제율</div>
+            <div class="v" id="r-rate">—</div>
+            <div class="s">전체 채무 대비</div>
+          </div>
+          <div class="stat">
+            <div class="k">면책 예상액</div>
+            <div class="v" id="r-discharge">—</div>
+            <div class="s">채무 − 총 변제액</div>
+          </div>
+          <div class="stat">
+            <div class="k">월 가용소득</div>
+            <div class="v" id="r-available">—</div>
+            <div class="s">소득 − 생계비</div>
+          </div>
+        </div>
+
+        <div class="gauge">
+          <div class="gauge-top">
+            <span>총 변제율</span>
+            <span class="pct" id="r-rate-pct">—</span>
+          </div>
+          <div class="gauge-bar">
+            <div class="gauge-fill" id="r-gauge"></div>
+          </div>
+          <div class="gauge-legend"><span>0%</span><span>50%</span><span>100%</span></div>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-row"><span class="k">2026년 인정 생계비 (중위소득 60%)</span><span class="v" id="d-living">—</span></div>
+          <div class="detail-row"><span class="k">월 가용소득</span><span class="v" id="d-available">—</span></div>
+          <div class="detail-row"><span class="k">채무 합계 (담보+무담보)</span><span class="v" id="d-debt">—</span></div>
+          <div class="detail-row"><span class="k">청산가치 (재산 − 면제재산)</span><span class="v" id="d-liquidation">—</span></div>
+          <div class="detail-row"><span class="k">청산가치 기준 월 변제금 (36개월)</span><span class="v" id="d-liq-36">—</span></div>
+          <div class="detail-row"><span class="k">청산가치 기준 월 변제금 (60개월)</span><span class="v" id="d-liq-60">—</span></div>
+          <div class="detail-row"><span class="k">법정 최저변제액 (3년 총액)</span><span class="v" id="d-minpay">—</span></div>
+          <div class="detail-row total"><span class="k">무담보 채무 기준 변제율</span><span class="v" id="d-unsec-rate">—</span></div>
+        </div>
+
+        <div class="note" id="r-warning" hidden></div>
+        <div class="note info">
+          <span aria-hidden="true">ⓘ</span>
+          <span>실제 변제금은 관할 법원 실무, 추가 생계비 인정, 재산 평가, 회생위원 보수에 따라 달라집니다. 이 결과는 구조를 이해하기 위한 참고치입니다.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="prose" style="margin:20px 0 0">
+      <h2 id="what">개인회생 변제금은 무엇으로 정해지나요</h2>
+      <p>개인회생에서 매달 내는 돈은 협상으로 깎는 금액이 아니라 <strong>소득과 재산에서 계산되는 금액</strong>입니다. 「채무자 회생 및 파산에 관한 법률」(이하 채무자회생법) 제579조 제4호는 가용소득을 "채무자가 받는 소득에서 소득세·지방소득세·건강보험료 등과 채무자 및 피부양자의 생계비, 영업 유지에 필요한 비용을 뺀 나머지"로 정의합니다. 이 가용소득 전부가 원칙적으로 변제에 들어갑니다.</p>
+      <p>여기에 두 번째 축이 <strong>청산가치 보장</strong>입니다. 채무자회생법 제614조 제1항 제4호는 변제계획에 따른 총변제액이 인가결정일 기준 청산가치(지금 파산하면 채권자가 배당받을 금액)보다 적지 않아야 인가할 수 있다고 정합니다. 그래서 소득이 적어도 재산이 있으면 변제금이 올라가거나 기간이 늘어납니다.</p>
+
+      <h3>계산 구조</h3>
+      <div class="formula">
+        <span class="c">// 1단계 — 가용소득</span><br>
+        생계비 = 기준 중위소득(부양가족 수) × 60%<br>
+        가용소득 = 월 소득 − 생계비 <span class="c">(세금·보험료는 실수령액으로 반영)</span><br><br>
+        <span class="c">// 2단계 — 청산가치</span><br>
+        청산가치 = 보유 재산(처분가치) − 면제·압류금지 재산<br><br>
+        <span class="c">// 3단계 — 월 변제금</span><br>
+        청산가치 기준 월 변제금 = 청산가치 ÷ 변제 개월 수<br>
+        <b>월 변제금 = max(가용소득, 청산가치 기준 월 변제금)</b><br>
+        총변제액 = 월 변제금 × 변제 개월 수 <span class="c">(채무 원금을 넘지 않음)</span>
+      </div>
+
+      <h3>2026년 부양가족 수별 생계비</h3>
+      <p>개인회생 실무는 신청 당시 기준 중위소득의 60%를 기본 생계비로 삼습니다. 아래는 2026년 기준 중위소득(보건복지부 고시 제2025-135호)으로 계산한 금액입니다.</p>
+      <table>
+        <thead><tr><th>부양가족 수(본인 포함)</th><th class="num">2026년 기준 중위소득</th><th class="num">생계비 (60%)</th></tr></thead>
+        <tbody>
+          <tr><td>1명</td><td class="num">2,564,238원</td><td class="num">1,538,543원</td></tr>
+          <tr><td>2명</td><td class="num">4,199,292원</td><td class="num">2,519,575원</td></tr>
+          <tr><td>3명</td><td class="num">5,359,036원</td><td class="num">3,215,422원</td></tr>
+          <tr><td>4명</td><td class="num">6,494,738원</td><td class="num">3,896,843원</td></tr>
+          <tr><td>5명</td><td class="num">7,556,719원</td><td class="num">4,534,031원</td></tr>
+          <tr><td>6명</td><td class="num">8,555,952원</td><td class="num">5,133,571원</td></tr>
+        </tbody>
+      </table>
+      <p>표의 금액은 어디까지나 <strong>기본 생계비</strong>입니다. 월세·주택담보대출 이자, 미성년 자녀 교육비, 계속 드는 의료비, 노부모 부양료는 계약서·이체 내역·영수증으로 소명하면 합리적 범위에서 추가 인정을 받을 수 있습니다. 반대로 실제 지출이 기본 생계비보다 적으면 법원이 생계비를 낮춰 잡을 수 있습니다.</p>
+
+      <h3>청산가치 보장과 변제기간 36개월 vs 60개월</h3>
+      <p>변제기간은 원칙적으로 3년(36개월)이고, 3년 총변제액이 청산가치에 미달하는 등 특별한 사정이 있으면 최장 5년(60개월)까지 늘릴 수 있습니다(채무자회생법 제611조 제5항). 기간이 길어지면 월 부담은 줄지만 이자 없이 갚는 기간이 길어지고, 그만큼 오래 소득을 유지해야 합니다.</p>
+      <p>이 계산기는 두 기간을 모두 계산해, 청산가치를 채우는 쪽을 먼저 보여 줍니다. 60개월로도 청산가치에 미달하면 재산 처분이나 월 변제금 상향을 검토해야 한다는 안내가 나옵니다.</p>
+
+      <h3>최저변제액이라는 하한선</h3>
+      <p>채권자나 회생위원이 이의를 제기하면 총변제액이 법이 정한 최저변제액 이상이어야 인가됩니다(채무자회생법 제614조 제2항). 채무 총액이 5천만 원 미만이면 5%, 5천만 원 이상이면 3%에 100만 원을 더한 금액이며, 상한은 3천만 원입니다.</p>
+      <table>
+        <thead><tr><th>채무 총액</th><th class="num">최저 총변제액</th><th class="num">36개월 환산</th></tr></thead>
+        <tbody>
+          <tr><td>3,000만 원</td><td class="num">150만 원 (5%)</td><td class="num">41,667원</td></tr>
+          <tr><td>5,000만 원</td><td class="num">250만 원 (3%+100만)</td><td class="num">69,445원</td></tr>
+          <tr><td>1억 원</td><td class="num">400만 원</td><td class="num">111,112원</td></tr>
+          <tr><td>3억 원</td><td class="num">1,000만 원</td><td class="num">277,778원</td></tr>
+          <tr><td>10억 원</td><td class="num">3,000만 원 (상한)</td><td class="num">833,334원</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>개인회생 변제금은 어떻게 정해지나요?</summary>
+          <div class="a"><p>월 소득에서 세금·보험료와 법원이 인정하는 생계비를 뺀 <strong>가용소득</strong>이 기본입니다. 여기에 3년 총변제액이 <strong>청산가치</strong>보다 적으면 안 된다는 원칙이 더해져 월 변제금과 기간이 정해집니다. 빚의 몇 %처럼 정해진 비율은 없습니다.</p></div>
+        </details>
+        <details>
+          <summary>부양가족은 어떻게 세나요?</summary>
+          <div class="a"><p>주민등록상 가구원 수가 아니라 실제로 부양하는 사람입니다. 소득이 없는 배우자, 미성년 자녀, 부양하는 부모는 포함되고, 소득이 있는 배우자나 따로 생계를 꾸리는 형제는 제외됩니다. 따로 살아도 송금 내역 등으로 부양 사실을 소명하면 인정될 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>가용소득이 0원이면 변제금도 0원인가요?</summary>
+          <div class="a"><p>아닙니다. 생계비를 그대로 인정해 가용소득이 0원이 되면, 실무에서는 실제 지출에 맞춰 생계비를 낮추고 최저변제액 이상을 내는 계획을 세웁니다. 생계비를 낮춰도 생활이 어려운 수준이라면 개인파산을 함께 검토하게 됩니다.</p></div>
+        </details>
+        <details>
+          <summary>재산이 있으면 변제금이 올라가나요?</summary>
+          <div class="a"><p>네. 보유 재산의 처분가치가 청산가치가 되어 총변제액의 하한을 만듭니다. 재산이 많을수록 월 변제금이 올라가거나 기간이 늘어납니다. 압류금지 재산과 법원이 면제한 재산은 청산가치에서 빠지며, 배우자 명의 재산은 원칙적으로 포함되지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary>변제금을 못 내면 어떻게 되나요?</summary>
+          <div class="a"><p>변제계획을 수행하지 못하면 인가가 취소되어 면책을 받지 못하고 채무가 다시 살아납니다. 다만 질병·실직·부양가족 증가처럼 사유가 소명되면 변제계획 변경을 신청할 수 있습니다. 무리한 변제금을 잡기보다 수행 가능한 금액으로 계획하는 것이 중요합니다.</p></div>
+        </details>
+        <details>
+          <summary>계산 결과와 실제 인가 금액이 다를 수 있나요?</summary>
+          <div class="a"><p>네. 관할 법원 실무, 인정되는 부양가족 수, 추가 생계비, 재산 평가액, 회생위원 보수에 따라 달라집니다. 이 계산기는 구조를 이해하기 위한 참고치이며 법률 자문이 아닙니다. 실제 신청 전에는 전문가 상담을 권합니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <div class="related">
+        <a href="../dsr/"><strong>부동산 대출 DSR 계산기</strong><span>주담대 DSR·월 상환액·총 이자</span></a>
+        <a href="../severance/"><strong>퇴직금·실업급여 계산기</strong><span>퇴직금과 구직급여 예상액</span></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../"><span class="mark">K</span><span>KCalcHub<small>한국 금융 계산기</small></span></a>
+        <p style="max-width:26em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+      </div>
+      <div>
+        <h4>계산기</h4>
+        <ul>
+          <li><a href="../rehab/">개인회생 변제금</a></li>
+          <li><a href="../dsr/">부동산 DSR</a></li>
+          <li><a href="../severance/">퇴직금·실업급여</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>사이트</h4>
+        <ul>
+          <li><a href="../about/">소개</a></li>
+          <li><a href="../privacy/">개인정보처리방침</a></li>
+          <li><a href="../contact/">문의</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      KCalcHub의 모든 계산 결과는 공개된 기준값과 일반적인 산식에 따른 참고 자료이며, 법률·세무·금융 자문이 아닙니다. 실제 인가·심사·지급 금액은 관련 기관의 판단에 따르므로 중요한 결정 전에 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+      <div class="copy">© 2026 KCalcHub. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/rehab.js"></script>
+</body>
+</html>

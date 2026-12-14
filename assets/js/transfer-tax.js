@@ -180,14 +180,16 @@
         : '양도차익 전액 과세';
     out.lthdRate.textContent = K.pct(d.lthdRate, 0) + ' — ' + d.lthdType;
     out.base.textContent = K.wonShort(Math.round(d.base));
-    out.rate.textContent = K.pct(d.ratePct, 0) + (d.holdMonths < 24 ? ' (단기양도)' : ' (기본세율)');
+    out.rate.textContent = d.exempt
+      ? '— (비과세)'
+      : K.pct(d.ratePct, 0) + (d.holdMonths < 24 ? ' (단기양도)' : ' (기본세율)');
 
     out.dSell.textContent = K.won(d.sell);
     out.dBuy.textContent = K.won(d.buy);
     out.dExpense.textContent = K.won(d.expense);
     out.dGain.textContent = K.won(Math.round(d.gain));
     out.dTaxableGain.textContent = K.won(Math.round(d.taxedGain));
-    out.dLthd.textContent = K.won(Math.round(d.lthd)) + ' (' + K.pct(d.lthdRate, 0) + ')';
+    out.dLthd.textContent = d.exempt ? '— (비과세)' : K.won(Math.round(d.lthd)) + ' (' + K.pct(d.lthdRate, 0) + ')';
     out.dIncome.textContent = K.won(Math.round(d.income));
     out.dBase.textContent = K.won(Math.round(d.base));
     out.dCalc.textContent = K.won(Math.round(d.calcTax));

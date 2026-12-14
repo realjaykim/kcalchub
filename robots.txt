@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://realjaykim.github.io/kcalchub/sitemap.xml
+Sitemap: https://kcalchub.com/sitemap.xml

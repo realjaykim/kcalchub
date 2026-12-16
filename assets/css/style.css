@@ -747,3 +747,24 @@ input[type=number] { -moz-appearance: textfield; }
 
 /* 본문 안에서 쓰는 박스 (문의 페이지 등) */
 .prose .panel { padding: 16px; }
+
+/* ---------- 방문자 카운터 ---------- */
+.visitor-counter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin-top: 12px;
+  font-size: .78rem;
+  line-height: 1.5;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.visitor-counter .vc-label { font-weight: 700; color: var(--ink); }
+.visitor-counter strong {
+  font-family: var(--mono);
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.visitor-counter .vc-sep { color: var(--line-strong); }

@@ -236,12 +236,6 @@ strong { font-weight: 700; color: var(--ink-2); }
   color: var(--muted-2);
 }
 .dir-row .row-go { color: var(--brand); font-weight: 700; white-space: nowrap; }
-.dir-row.soon { cursor: default; }
-.dir-row.soon:hover { background: transparent; }
-.dir-row.soon .row-title { color: var(--text); font-weight: 400; }
-.dir-row.soon:hover .row-title { color: var(--text); text-decoration: none; }
-.dir-row.soon .row-meta { color: var(--muted-2); }
-
 .empty-note {
   display: none;
   padding: 20px 0;
@@ -720,6 +714,7 @@ input[type=number] { -moz-appearance: textfield; }
   .lead-block { grid-template-columns: 1fr; gap: 18px; }
   .lead-search { padding-top: 0; }
   .principles { grid-template-columns: 1fr; gap: 14px; }
+  .guide-grid { grid-template-columns: 1fr; gap: 0; }
 }
 @media (max-width: 760px) {
   body { font-size: 15.5px; }
@@ -747,6 +742,65 @@ input[type=number] { -moz-appearance: textfield; }
 
 /* 본문 안에서 쓰는 박스 (문의 페이지 등) */
 .prose .panel { padding: 16px; }
+
+/* ---------- 가이드 카드 / 글 머리 ---------- */
+.guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  border-top: 2px solid var(--line-strong);
+  padding: 12px 0 14px;
+  color: var(--text);
+}
+.guide-card:hover { text-decoration: none; }
+.guide-tag {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--mono);
+  font-size: .72rem;
+  color: var(--muted-2);
+}
+.guide-title {
+  display: block;
+  margin-bottom: 6px;
+  font-size: .98rem;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.guide-card:hover .guide-title { color: var(--brand); text-decoration: underline; }
+.guide-desc {
+  display: block;
+  font-size: .84rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.guide-go {
+  display: block;
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.article-meta {
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: .77rem;
+  color: var(--muted-2);
+}
+.prose .lead-note {
+  padding: 10px 14px;
+  margin: 0 0 1.2em;
+  border-left: 3px solid var(--line-strong);
+  background: var(--shade);
+  font-size: .9rem;
+}
+.prose .lead-note p:last-child { margin-bottom: 0; }
+.prose .lead-note ul { margin-bottom: 0; }
 
 /* ---------- 방문자 카운터 ---------- */
 .visitor-counter {

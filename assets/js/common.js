@@ -110,11 +110,6 @@
       /* 분류 블록: 보이는 계산기가 없는 묶음은 접는다 */
       Array.prototype.forEach.call(document.querySelectorAll('.dir-group'), function (group) {
         var rows = group.querySelectorAll('[data-tool]');
-        if (!rows.length) {
-          /* 준비 중 묶음은 검색·분류를 쓰는 동안 감춘다 */
-          group.hidden = !!(state.q || state.cat !== 'all');
-          return;
-        }
         var any = Array.prototype.some.call(rows, function (r) { return r.style.display !== 'none'; });
         group.hidden = !any;
       });

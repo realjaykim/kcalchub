@@ -714,7 +714,6 @@ input[type=number] { -moz-appearance: textfield; }
   .lead-block { grid-template-columns: 1fr; gap: 18px; }
   .lead-search { padding-top: 0; }
   .principles { grid-template-columns: 1fr; gap: 14px; }
-  .guide-grid { grid-template-columns: 1fr; gap: 0; }
 }
 @media (max-width: 760px) {
   body { font-size: 15.5px; }
@@ -751,6 +750,7 @@ input[type=number] { -moz-appearance: textfield; }
   border-top: 2px solid var(--line-strong);
   padding: 12px 0 14px;
   color: var(--text);
+  word-break: keep-all;
 }
 .guide-card:hover { text-decoration: none; }
 .guide-tag {
@@ -791,6 +791,9 @@ input[type=number] { -moz-appearance: textfield; }
   border-top: 1px solid var(--line);
   font-size: .77rem;
   color: var(--muted-2);
+}
+@media (max-width: 940px) {
+  .guide-grid { grid-template-columns: 1fr; gap: 0; }
 }
 .prose .lead-note {
   padding: 10px 14px;

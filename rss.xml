@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KCalcHub — 한국 금융·노무 계산기</title>
+    <link>https://kcalchub.com/</link>
+    <description>2026년 기준 한국 금융·노무·부동산 계산기 7종과 실무 가이드. 개인회생 변제금, DSR, 전세대출 이자, 양도소득세, 중개보수, 연봉 실수령액, 퇴직금·실업급여를 브라우저에서 바로 계산합니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 18 Dec 2026 06:37:39 +0000</lastBuildDate>
+    <atom:link href="https://kcalchub.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>개인회생 중 운동·헬스장·PT 비용은 생계비로 인정될까</title>
+      <link>https://kcalchub.com/guide/rehab-vs-workout/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/rehab-vs-workout/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>기준 중위소득 60% 기본 생계비와 추가 인정 항목, 재활치료비 소명 방법, 변제금에 미치는 영향을 계산 예시로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>DSR 40%, 대출 한도는 어떻게 정해지나 — 계산 전에 알아야 할 것</title>
+      <link>https://kcalchub.com/guide/dsr-loan-guide/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/dsr-loan-guide/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>DSR 계산식과 40% 규제선, 기존 대출이 한도에 미치는 영향, 한도를 늘리는 네 가지 방법을 2026년 예시로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>퇴직금·실업급여·연봉 실수령액, 퇴사 전 체크리스트</title>
+      <link>https://kcalchub.com/guide/severance-salary-checklist/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/severance-salary-checklist/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>평균임금과 퇴직금 계산, 2026년 실업급여 상·하한과 수급일수, 4대보험 요율과 신고 기한을 순서대로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>개인회생 변제금 계산기 (2026년 기준)</title>
+      <link>https://kcalchub.com/rehab/</link>
+      <guid isPermaLink="true">https://kcalchub.com/rehab/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>소득·부양가족·채무·재산으로 예상 월 변제금과 총 변제율, 청산가치 보장 여부를 계산합니다.</description>
+    </item>
+    <item>
+      <title>부동산 대출 DSR · 월 상환액 계산기</title>
+      <link>https://kcalchub.com/dsr/</link>
+      <guid isPermaLink="true">https://kcalchub.com/dsr/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>DSR 비율과 40% 규제선, 월 상환액, 총 이자, 남은 한도를 한 번에 계산합니다.</description>
+    </item>
+    <item>
+      <title>퇴직금 · 실업급여 계산기 (2026년 기준)</title>
+      <link>https://kcalchub.com/severance/</link>
+      <guid isPermaLink="true">https://kcalchub.com/severance/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>평균임금으로 퇴직금과 1일 구직급여, 예상 수급일수를 한 번에 계산합니다.</description>
+    </item>
+    <item>
+      <title>2026 연봉 실수령액 계산기</title>
+      <link>https://kcalchub.com/salary/</link>
+      <guid isPermaLink="true">https://kcalchub.com/salary/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>연봉과 비과세액, 부양가족 수로 월 실수령액과 4대보험·소득세 공제 명세를 계산합니다.</description>
+    </item>
+    <item>
+      <title>부동산 양도소득세 간이 계산기 (2026년 기준)</title>
+      <link>https://kcalchub.com/transfer-tax/</link>
+      <guid isPermaLink="true">https://kcalchub.com/transfer-tax/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>양도차익에서 장기보유특별공제와 기본공제를 빼고 누진세율로 세액을 계산합니다.</description>
+    </item>
+    <item>
+      <title>전세대출 이자 · 전월세 전환 계산기</title>
+      <link>https://kcalchub.com/jeonse-interest/</link>
+      <guid isPermaLink="true">https://kcalchub.com/jeonse-interest/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>전세대출 월 이자와 법정 전월세전환율 상한, 전세·월세 주거비 비교를 한 화면에서 계산합니다.</description>
+    </item>
+    <item>
+      <title>부동산 중개보수(복비) 계산기</title>
+      <link>https://kcalchub.com/brokerage-fee/</link>
+      <guid isPermaLink="true">https://kcalchub.com/brokerage-fee/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>거래금액과 상한요율·한도액으로 중개보수 상한과 부가세 포함 총액을 계산합니다.</description>
+    </item>
+    <item>
+      <title>KCalcHub | 2026 금융·노무·부동산 계산기 7종</title>
+      <link>https://kcalchub.com/</link>
+      <guid isPermaLink="true">https://kcalchub.com/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:30:00 +0900</pubDate>
+      <description>2026년 기준 생계비·금리를 반영한 금융·노무 계산기 7종. 계산 근거와 공식을 함께 공개합니다.</description>
+    </item>
+  </channel>
+</rss>

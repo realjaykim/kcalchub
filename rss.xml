@@ -5,7 +5,7 @@
     <link>https://kcalchub.com/</link>
     <description>2026년 기준 한국 금융·노무·부동산 계산기 7종과 실무 가이드. 개인회생 변제금, DSR, 전세대출 이자, 양도소득세, 중개보수, 연봉 실수령액, 퇴직금·실업급여를 브라우저에서 바로 계산합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:37:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:40:00 +0000</lastBuildDate>
     <atom:link href="https://kcalchub.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>개인회생 중 운동·헬스장·PT 비용은 생계비로 인정될까</title>
@@ -30,6 +30,46 @@
       <pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
       <description>평균임금과 퇴직금 계산, 2026년 실업급여 상·하한과 수급일수, 4대보험 요율과 신고 기한을 순서대로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>2026년 4대보험 요율 인상과 연봉 구간별 실수령액 변화</title>
+      <link>https://kcalchub.com/guide/2026-salary-deduction/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/2026-salary-deduction/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>2026년 국민연금·건강보험·장기요양 요율 인상 폭과 연봉 3,000만~2억원 구간별 월 실수령액 변화를 2025년과 비교한 표로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>1세대 1주택 양도소득세 비과세 요건과 12억 초과분 계산법</title>
+      <link>https://kcalchub.com/guide/transfer-tax-1home-exempt/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/transfer-tax-1home-exempt/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>2년 보유·거주 요건, 12억원 초과 고가주택의 초과분 안분 과세와 장기보유특별공제 80% 계산을 예시로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>2026년 전월세전환율 계산법과 전세대출 이자 비교 기준</title>
+      <link>https://kcalchub.com/guide/jeonse-vs-wolse-rate/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/jeonse-vs-wolse-rate/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>기준금리 3.25% 기준 법정 전월세전환율 상한 5.25%와 전세대출 이자·자기자금 기회비용을 같은 기준으로 비교하는 방법을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>매매·전세·월세 부동산 중개보수 상한요율표와 부가세 정리</title>
+      <link>https://kcalchub.com/guide/brokerage-fee-negotiation/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/brokerage-fee-negotiation/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>2021.10.19 시행 상한요율표와 한도액, 월세 거래금액 환산, 부가세 10%·4%와 협의 방법을 계산 예시로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>실업급여(구직급여) 수급 조건, 1일 상한액·하한액 및 조기재취업수당</title>
+      <link>https://kcalchub.com/guide/unemployment-benefit-2026/</link>
+      <guid isPermaLink="true">https://kcalchub.com/guide/unemployment-benefit-2026/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0900</pubDate>
+      <category>가이드</category>
+      <description>2026년 1일 상한 68,100원·하한 66,048원, 피보험 180일 요건, 소정급여일수와 조기재취업수당 계산을 예시로 정리했습니다.</description>
     </item>
     <item>
       <title>개인회생 변제금 계산기 (2026년 기준)</title>

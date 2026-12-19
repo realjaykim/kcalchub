@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 전월세전환율 계산법과 전세대출 이자 비교 기준 (2026) | KCalcHub</title>
+<meta name="description" content="2026년 기준금리 3.25% 기준 법정 전월세전환율 상한 5.25%와 실제 전환율 계산식, 전세대출 이자와 자기자금 기회비용으로 전세·월세를 비교하는 방법을 예시로 정리했습니다.">
+<meta name="keywords" content="전월세전환율 계산, 2026 전월세전환율, 법정 전환율 상한 5.25%, 전세대출 이자 계산, 전세 월세 비교, 기준금리 3.25, 주택임대차보호법 제7조의2, 전세대출 이자 비교">
+<meta name="robots" content="index, follow">
+<meta name="naver-site-verification" content="6edc1e30bfd691a270194a548224ba27fca09e2f" />
+<meta name="author" content="KCalcHub">
+<link rel="canonical" href="https://kcalchub.com/guide/jeonse-vs-wolse-rate/">
+<link rel="alternate" type="application/rss+xml" title="KCalcHub RSS 피드" href="https://kcalchub.com/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCalcHub">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2026년 전월세전환율 계산법과 전세대출 이자 비교 기준">
+<meta property="og:description" content="전월세전환율 계산식과 2026년 법정 상한 5.25%, 전세대출 이자와 월세 비용을 같은 기준으로 비교하는 방법을 정리했습니다.">
+<meta property="og:url" content="https://kcalchub.com/guide/jeonse-vs-wolse-rate/">
+<meta property="og:image" content="https://kcalchub.com/assets/og/guide-jeonse-vs-wolse-rate.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="2026년 전월세전환율 계산법과 전세대출 이자 비교 기준">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026년 전월세전환율 계산법과 전세대출 이자 비교 기준">
+<meta name="twitter:description" content="전월세전환율 계산식과 2026년 법정 상한 5.25%, 전세대출 이자와 월세 비용을 같은 기준으로 비교하는 방법을 정리했습니다.">
+<meta name="twitter:image" content="https://kcalchub.com/assets/og/guide-jeonse-vs-wolse-rate.png">
+<meta name="twitter:image:alt" content="2026년 전월세전환율 계산법과 전세대출 이자 비교 기준">
+<meta name="theme-color" content="#0f2942">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=10">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "2026년 전월세전환율 계산법과 전세대출 이자 비교 기준",
+      "description": "2026년 기준금리 3.25% 기준 법정 전월세전환율 상한 5.25%와 실제 전환율 계산식, 전세대출 이자와 자기자금 기회비용으로 전세·월세를 비교하는 방법을 예시로 정리했습니다.",
+      "url": "https://kcalchub.com/guide/jeonse-vs-wolse-rate/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://kcalchub.com/assets/og/guide-jeonse-vs-wolse-rate.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://kcalchub.com/guide/jeonse-vs-wolse-rate/"
+      },
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Organization",
+        "name": "KCalcHub",
+        "url": "https://kcalchub.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KCalcHub",
+        "url": "https://kcalchub.com/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KCalcHub",
+        "url": "https://kcalchub.com/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "전월세전환율"
+        },
+        {
+          "@type": "Thing",
+          "name": "전세대출 이자"
+        },
+        {
+          "@type": "Thing",
+          "name": "전세와 월세 비용 비교"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://kcalchub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://kcalchub.com/#guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "전월세전환율과 전세대출 비교",
+          "item": "https://kcalchub.com/guide/jeonse-vs-wolse-rate/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "법정 상한을 넘는 월세를 제시받았습니다. 어떻게 하죠?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전월세전환율이 법정 상한을 넘으면 임차인에게 불리한 부분은 효력이 없고, 이미 더 낸 월세는 반환을 청구할 수 있습니다. 다만 상한은 보증금을 월세로 전환하는 경우에 적용되고, 신규 계약에서 처음부터 월세로 정한 경우에는 적용되지 않습니다. 계약 유형이 애매하면 주택임대차분쟁조정위원회에 상담하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "기준금리가 바뀌면 상한도 바로 바뀌나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 상한은 계약 체결일(갱신 계약은 체결일)의 기준금리로 계산합니다. 2026년 11월 26일 기준금리가 연 3.25%로 오르면서 상한은 5.00%에서 5.25%가 됐습니다. 금리 결정일 전후로 계약한다면 날짜를 확인해 계산기의 기준금리 칸에 계약일 기준 값을 넣으세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전세대출 이자에 보증료나 보험료도 포함되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 이 계산기는 순수 이자만 계산합니다. 전세보증금 반환보증 보증료(연 0.1~0.2% 수준), 인지세, 근저당 설정비용은 별도로 듭니다. 보증료까지 반영하려면 대출금리에 보증료율을 더해 넣으면 근사치를 얻을 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월세보증금이 전세보증금보다 크면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보증금 차액이 0 이하가 되어 전환율을 계산할 수 없습니다. 이 경우는 전세를 월세로 전환하는 상황이 아니므로, 전세 조건과 월세 조건의 보증금을 다시 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전세대출 한도는 어떻게 정해지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보증금 대비 대출 비율(LTV)과 소득·기존 대출에 따른 DSR, 보증기관(HUG·HF·SGI) 한도가 함께 작용합니다. DSR 계산기로 대략적인 상환 능력을 확인한 뒤 은행에 문의하는 것이 빠릅니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../../#tools">계산기</a>
+      <a href="../../#guides" aria-current="page">가이드</a>
+      <a href="../../about/">소개</a>
+      <a href="../../contact/">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <div class="page-head">
+      <nav class="breadcrumb" aria-label="위치"><a href="../../">홈</a><span>/</span><a href="../../#guides">가이드</a><span>/</span>전월세전환율과 전세대출 비교</nav>
+      <h1>2026년 전월세전환율 계산법과 전세대출 이자 비교 기준</h1>
+      <p class="lead">전세를 월세로 바꿀 때 적용하는 비율이 전월세전환율입니다. 이 비율이 법정 상한을 넘으면 초과 부분은 효력이 없고, 전세와 월세 중 어느 쪽이 유리한지는 대출이자만이 아니라 묶이는 자기자금까지 같은 기준으로 놓아야 제대로 비교됩니다. 2026년 기준금리와 함께 계산법을 풀어 보았습니다.</p>
+      <p class="article-meta">가이드 · 2026년 12월 19일 · 기준: 주택임대차보호법 제7조의2, 2026년 11월 26일 이후 한국은행 기준금리 연 3.25%</p>
+    </div>
+
+    <article class="prose" style="margin:20px 0 0">
+      <nav class="toc" aria-label="목차">
+        <strong>이 글에서 다루는 것</strong>
+        <ol>
+          <li><a href="#summary">먼저 결론부터</a></li>
+          <li><a href="#rate">전월세전환율 계산식</a></li>
+          <li><a href="#cap">법정 상한: 기준금리 + 2%p, 최대 10%</a></li>
+          <li><a href="#loan">전세대출 이자 계산</a></li>
+          <li><a href="#compare">전세 vs 월세: 같은 기준으로 비교</a></li>
+          <li><a href="#checklist">계약 전에 확인할 것</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="summary">먼저 결론부터</h2>
+      <div class="lead-note">
+        <ul>
+          <li>전월세전환율 = <strong>월세 × 12 ÷ (전세보증금 − 월세보증금) × 100</strong>입니다. 보증금을 줄이는 대신 월세로 바꿀 때 1년치 월세가 줄어든 보증금의 몇 %인지를 나타냅니다.</li>
+          <li>법정 상한은 <strong>min(연 10%, 한국은행 기준금리 + 연 2%p)</strong>입니다. 2026년 11월 26일 기준금리가 연 3.25%로 오르면서 상한은 <strong>연 5.25%</strong>가 됐습니다(2026년 8월 27일~11월 25일에는 5.00%).</li>
+          <li>상한을 넘는 약정은 임차인에게 불리한 부분만 효력이 없습니다. 다만 이 상한은 보증금을 월세로 전환할 때 적용되고, 처음부터 월세로 정한 신규 계약에는 적용되지 않습니다.</li>
+          <li>전세대출 이자는 <strong>대출금액 × 연금리 ÷ 12</strong>(만기일시상환 기준)로 계산합니다. 2억원을 연 3.5%로 빌리면 월 583,333원입니다.</li>
+        </ul>
+      </div>
+
+      <h2 id="rate">전월세전환율 계산식</h2>
+      <p>전월세전환율은 전세보증금과 월세보증금의 차액을 월세로 바꿨을 때 적용된 연간 비율입니다. 식은 단순합니다.</p>
+      <div class="formula">
+        <span class="c">// 적용 전환율</span><br>
+        전환율(%) = 월세 × 12 ÷ (전세보증금 − 월세보증금) × 100<br><br>
+        <span class="c">// 법정 상한 (주택임대차보호법 제7조의2)</span><br>
+        상한 = min(연 10%, 기준금리 + 연 2%p)<br>
+        월세 상한액 = 보증금 차액 × 상한 ÷ 12<br><br>
+        <span class="c">// 반대로 상한 이내 월세를 계산하면</span><br>
+        <b>월세 상한액 = (전세보증금 − 월세보증금) × 5.25% ÷ 12</b> (2026년 11월 26일 이후 계약)
+      </div>
+      <p>예를 들어 전세보증금 3억원을 보증금 1억원 + 월세로 바꿨을 때 월세가 80만원이라면, 보증금 차액 2억원에 대한 전환율은 80만원 × 12 ÷ 2억원 = <strong>4.8%</strong>입니다. 같은 조건에서 월세가 90만원이면 900,000 × 12 ÷ 2억 = 5.4%로, 2026년 11월 26일 이후 계약 기준 법정 상한 5.25%를 넘습니다.</p>
+      <table>
+        <thead><tr><th>보증금 차액 2억원 기준 전환율</th><th class="num">월세</th><th>판단 (상한 5.25%)</th></tr></thead>
+        <tbody>
+          <tr><td>4.0%</td><td class="num">666,667원</td><td>상한 이하</td></tr>
+          <tr><td>4.5%</td><td class="num">750,000원</td><td>상한 이하</td></tr>
+          <tr><td>5.0%</td><td class="num">833,333원</td><td>상한 이하</td></tr>
+          <tr><td>5.25%</td><td class="num">875,000원</td><td>법정 상한</td></tr>
+          <tr><td>5.5%</td><td class="num">916,667원</td><td>상한 초과</td></tr>
+          <tr><td>6.0%</td><td class="num">1,000,000원</td><td>상한 초과</td></tr>
+        </tbody>
+      </table>
+      <p>보증금 차액이 2억원이면 2026년 11월 26일 이후 계약의 월세 상한은 875,000원입니다. 집주인이 월세 95만원을 제시했다면 전환율은 5.7%로 상한을 넘으므로, 875,000원 이하로 조정을 요구하거나 초과분에 대해 상담할 근거가 됩니다. <a href="../../jeonse-interest/">전세대출 이자 · 전월세 전환 계산기</a>에 전세보증금과 월세보증금, 월세, 계약일 기준금리를 넣으면 전환율과 상한 초과 여부를 바로 확인할 수 있습니다.</p>
+
+      <h2 id="cap">법정 상한: 기준금리 + 2%p, 최대 10%</h2>
+      <p>주택임대차보호법 제7조의2는 보증금의 전부 또는 일부를 월세로 전환하는 경우 전환율이 <strong>한국은행 기준금리에 대통령령으로 정하는 이율(연 2%)을 더한 비율</strong>을 넘지 못하게 합니다. 10%를 상한선으로 두고, 기준금리가 아무리 올라도 연 10%를 넘을 수는 없습니다.</p>
+      <table>
+        <thead><tr><th>적용 기간</th><th class="num">한국은행 기준금리</th><th class="num">법정 전환율 상한</th></tr></thead>
+        <tbody>
+          <tr><td>2026년 8월 27일 ~ 11월 25일</td><td class="num">연 3.00%</td><td class="num">연 5.00%</td></tr>
+          <tr><td>2026년 11월 26일 이후</td><td class="num">연 3.25%</td><td class="num">연 5.25%</td></tr>
+        </tbody>
+      </table>
+      <p>상한은 계약 체결일의 기준금리로 계산합니다. 갱신 계약도 체결일 기준입니다. 금리 결정일을 전후로 계약한다면 날짜에 따라 상한이 달라질 수 있으므로, 계약서 작성일을 확인하고 계산기의 기준금리 칸에 계약일 기준 값을 넣어야 합니다.</p>
+      <p>상한을 넘는 약정은 임차인에게 불리한 부분에 한해 효력이 없습니다. 이미 상한을 넘는 월세를 냈다면 초과분의 반환을 청구할 수 있습니다. 다만 두 가지를 구분해야 합니다. 첫째, 신규 계약에서 처음부터 월세로 정한 경우에는 전월세전환율 상한이 적용되지 않습니다. 둘째, 갱신 계약에서 월세를 올리는 경우에는 별도로 주택임대차보호법 제7조의 증액 상한(차임·보증금의 5%)이 적용됩니다. 내 상황이 전환인지 신규 월세인지 증액인지에 따라 기준이 다르므로, 계약 유형이 애매하면 주택임대차분쟁조정위원회에 상담하는 것이 안전합니다.</p>
+
+      <h2 id="loan">전세대출 이자 계산</h2>
+      <p>전세자금대출은 보통 1년 만기 후 연장하는 만기일시상환 구조라서, 만기 전까지 매달 내는 돈은 이자뿐입니다. 원금을 나눠 갚는 원리금균등 방식이면 월 상환액이 더 큽니다.</p>
+      <div class="formula">
+        <span class="c">// 만기일시상환</span><br>
+        월 이자 = 대출금액 × 연금리 ÷ 12<br>
+        연 이자 = 대출금액 × 연금리<br><br>
+        <span class="c">// 원리금균등이면 월 상환액이 더 큼</span><br>
+        <b>월 상환액 = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</b> (r = 연금리 ÷ 12, n = 개월)
+      </div>
+      <p>2억원을 연 3.5%로 빌리면 월 이자는 200,000,000 × 3.5% ÷ 12 = <strong>583,333원</strong>, 연 700만원입니다. 금리가 0.5%p 올라 연 4.0%가 되면 월 666,667원으로 월 약 83,000원이 늘어납니다. 전세대출 금리는 기준금리와 은행 가산금리에 따라 움직이므로, 계약 전에 실제 적용 금리와 한도(보증금 대비 LTV, DSR, 보증기관 한도)를 확인해야 합니다.</p>
+      <p>이 계산기는 순수 이자만 계산합니다. 전세보증금 반환보증 보증료(연 0.1~0.2% 수준), 인지세, 근저당 설정비용은 별도로 듭니다. 보증료까지 반영하려면 대출금리에 보증료율을 더해 넣으면 근사치를 얻을 수 있습니다.</p>
+
+      <h2 id="compare">전세 vs 월세: 같은 기준으로 비교</h2>
+      <p>월세와 전세대출 이자만 나란히 놓으면 보증금 차이를 놓치게 됩니다. 전세를 구하면 자기자금이 묶이고, 월세를 구하면 월세보증금만 묶입니다. 두 조건을 같은 기준으로 비교하려면 양쪽 모두 <strong>실제로 나가는 이자·월세 + 묶인 자기자금의 기회비용</strong>을 더해야 합니다.</p>
+      <div class="formula">
+        <span class="c">// 전세 월비용</span><br>
+        전세대출 이자 + (전세보증금 − 대출금액) × 기회비용률 ÷ 12<br><br>
+        <span class="c">// 월세 월비용</span><br>
+        월세 + 월세보증금 × 기회비용률 ÷ 12<br><br>
+        <span class="c">// 어느 쪽이 유리한가</span><br>
+        <b>월 차액 = 월세 월비용 − 전세 월비용</b> (양수면 전세 유리)
+      </div>
+      <p>기회비용률은 전세를 구하면 묶이는 자기자금을 다른 곳에 썼을 때 얻을 수 있는 수익률입니다. 예금 금리나 대출 금리를 넣으면 보수적으로 비교할 수 있습니다.</p>
+      <p><strong>계산 예시.</strong> 전세보증금 3억원, 전세대출 2억원(연 3.5%), 자기자금 1억원, 비교할 월세는 보증금 1억원 + 월세 80만원, 기회비용률 3.25%입니다.</p>
+      <table>
+        <thead><tr><th>항목</th><th class="num">전세</th><th class="num">월세</th></tr></thead>
+        <tbody>
+          <tr><td>보증금 / 대출</td><td class="num">3억원 / 2억원</td><td class="num">1억원 / —</td></tr>
+          <tr><td>대출 이자 (월)</td><td class="num">583,333원</td><td class="num">—</td></tr>
+          <tr><td>월세</td><td class="num">—</td><td class="num">800,000원</td></tr>
+          <tr><td>묶인 자기자금 기회비용 (월)</td><td class="num">270,833원 (1억 × 3.25% ÷ 12)</td><td class="num">270,833원 (1억 × 3.25% ÷ 12)</td></tr>
+          <tr><td><strong>월 주거비</strong></td><td class="num"><strong>854,167원</strong></td><td class="num"><strong>1,070,833원</strong></td></tr>
+          <tr><td>전세가 유리한 금액 (월)</td><td class="num" colspan="2"><strong>216,667원 (연 260만원)</strong></td></tr>
+        </tbody>
+      </table>
+      <p>이 조건에서는 전세가 월 216,667원 유리합니다. 이번에는 월세 80만원 조건의 전환율을 확인해 보겠습니다. 보증금 차액은 2억원이므로 전환율은 4.8%로 법정 상한 5.25% 이하이고, 월세를 95만원으로 올리면 5.7%로 상한을 넘습니다. 같은 비교에서 기회비용률을 대출금리와 같은 3.5%로 바꾸면 전세 월비용 875,000원, 월세 월비용 1,091,667원으로 차이는 216,667원 그대로입니다. 두 조건의 보증금 차액이 대출금액과 같을 때는 기회비용률을 어느 값으로 잡아도 차이가 일정하지만, 보증금과 대출금이 다르면 기회비용률에 따라 결론이 달라집니다.</p>
+      <p>자기자금이 거의 없이 전액 대출로 전세를 구하면 기회비용이 작아 전세가 유리하게 나오는 반면, 자기자금이 많이 묶이는 조건이면 월세 쪽이 유리해질 수 있습니다. 반대로 월세보증금이 커지면 월세의 기회비용도 함께 커집니다. 같은 집이라도 내 자금 사정에 따라 유불리가 달라지므로, <a href="../../jeonse-interest/">전세대출 이자 · 전월세 전환 계산기</a>에 내 대출금액·금리·기회비용률을 넣어 비교하는 것이 정확합니다.</p>
+
+      <h2 id="checklist">계약 전에 확인할 것</h2>
+      <ul>
+        <li><strong>계약일 기준 기준금리</strong> — 상한은 계약 체결일 기준금리로 계산합니다. 2026년 11월 26일 전후로 0.25%p 차이가 납니다.</li>
+        <li><strong>전환인지 신규 월세인지</strong> — 전월세전환율 상한은 보증금을 월세로 전환할 때 적용됩니다. 신규 월세 계약에는 적용되지 않으니 계약 유형을 먼저 확인하세요.</li>
+        <li><strong>갱신 시 증액 상한</strong> — 갱신 계약에서 월세를 올리는 경우에는 별도의 5% 증액 상한이 적용됩니다. 전환율 상한과 혼동하지 마세요.</li>
+        <li><strong>대출 실제 금리와 한도</strong> — 기준금리와 은행 가산금리에 따라 달라집니다. 보증기관(HUG·HF·SGI) 한도, 보증금 대비 LTV, 소득·기존 대출에 따른 DSR을 함께 확인하세요. <a href="../../dsr/">DSR 계산기</a>로 상환 능력을 먼저 가늠해 볼 수 있습니다.</li>
+        <li><strong>보증료와 부대비용</strong> — 전세보증금 반환보증 보증료(연 0.1~0.2% 수준), 인지세, 근저당 설정비는 이자와 별도입니다.</li>
+        <li><strong>관리비</strong> — 이 계산기는 관리비를 제외합니다. 전세와 월세의 관리비 차이도 함께 따져 보세요.</li>
+      </ul>
+
+      <h2>정리</h2>
+      <p>전월세전환율은 월세 × 12를 보증금 차액으로 나눈 값이고, 법정 상한은 기준금리 + 2%p(최대 10%)입니다. 2026년 11월 26일 이후 계약이라면 기준금리 3.25%를 기준으로 상한이 5.25%입니다. 전세와 월세 중 어느 쪽이 유리한지 판단할 때는 대출이자와 월세만 비교하지 말고, 양쪽에 묶이는 자기자금의 기회비용을 같은 기준으로 더해 비교해야 합니다.</p>
+
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>법정 상한을 넘는 월세를 제시받았습니다. 어떻게 하죠?</summary>
+          <div class="a"><p>전월세전환율이 법정 상한을 넘으면 임차인에게 불리한 부분은 효력이 없고, 이미 더 낸 월세는 반환을 청구할 수 있습니다. 다만 상한은 보증금을 월세로 전환하는 경우에 적용되고, 신규 계약에서 처음부터 월세로 정한 경우에는 적용되지 않습니다. 계약 유형이 애매하면 주택임대차분쟁조정위원회에 상담하세요.</p></div>
+        </details>
+        <details>
+          <summary>기준금리가 바뀌면 상한도 바로 바뀌나요?</summary>
+          <div class="a"><p>네. 상한은 계약 체결일(갱신 계약은 체결일)의 기준금리로 계산합니다. 2026년 11월 26일 기준금리가 연 3.25%로 오르면서 상한은 5.00%에서 5.25%가 됐습니다. 금리 결정일 전후로 계약한다면 날짜를 확인해 계산기의 기준금리 칸에 계약일 기준 값을 넣으세요.</p></div>
+        </details>
+        <details>
+          <summary>전세대출 이자에 보증료나 보험료도 포함되나요?</summary>
+          <div class="a"><p>아니요. 이 계산기는 순수 이자만 계산합니다. 전세보증금 반환보증 보증료(연 0.1~0.2% 수준), 인지세, 근저당 설정비용은 별도로 듭니다. 보증료까지 반영하려면 대출금리에 보증료율을 더해 넣으면 근사치를 얻을 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>월세보증금이 전세보증금보다 크면 어떻게 되나요?</summary>
+          <div class="a"><p>보증금 차액이 0 이하가 되어 전환율을 계산할 수 없습니다. 이 경우는 전세를 월세로 전환하는 상황이 아니므로, 전세 조건과 월세 조건의 보증금을 다시 확인하세요.</p></div>
+        </details>
+        <details>
+          <summary>전세대출 한도는 어떻게 정해지나요?</summary>
+          <div class="a"><p>보증금 대비 대출 비율(LTV)과 소득·기존 대출에 따른 DSR, 보증기관(HUG·HF·SGI) 한도가 함께 작용합니다. DSR 계산기로 대략적인 상환 능력을 확인한 뒤 은행에 문의하는 것이 빠릅니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <div class="related">
+        <a href="../../jeonse-interest/"><strong>전세대출 이자 · 전월세 전환 계산기</strong><span>전환율·법정 상한 확인과 전세·월세 비용 비교</span></a>
+        <a href="../../dsr/"><strong>부동산 대출 DSR 계산기</strong><span>소득 기준 대출 한도와 월 상환액</span></a>
+        <a href="../../brokerage-fee/"><strong>부동산 중개보수 계산기</strong><span>전·월세 계약 중개보수 상한</span></a>
+      </div>
+
+      <h2>이어서 읽을 가이드</h2>
+      <div class="related">
+        <a href="../brokerage-fee-negotiation/"><strong>매매·전세·월세 부동산 중개보수 상한요율표와 부가세 정리</strong><span>임대차 상한요율과 월세 환산·부가세</span></a>
+        <a href="../transfer-tax-1home-exempt/"><strong>1세대 1주택 양도소득세 비과세 요건과 12억 초과분 계산법</strong><span>2년 보유·거주 요건과 고가주택 안분 과세</span></a>
+        <a href="../dsr-loan-guide/"><strong>DSR 40%, 대출 한도는 어떻게 정해지나 — 계산 전에 알아야 할 것</strong><span>연간 원리금 계산 방식과 한도를 늘리는 네 가지 방법</span></a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../../"><span class="mark" aria-hidden="true">K</span><span>KCalcHub</span><span class="brand-sub">한국 금융·노무 계산기</span></a>
+        <p style="max-width:30em;margin:0">법령·고시 기준을 반영한 한국 금융·노무 계산기를 만듭니다. 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
+      </div>
+      <div>
+        <h4>계산기</h4>
+        <ul>
+          <li><a href="../../rehab/">개인회생 변제금</a></li>
+          <li><a href="../../dsr/">부동산 DSR</a></li>
+          <li><a href="../../jeonse-interest/">전세대출 이자</a></li>
+          <li><a href="../../transfer-tax/">양도소득세</a></li>
+          <li><a href="../../brokerage-fee/">중개보수</a></li>
+          <li><a href="../../salary/">연봉 실수령액</a></li>
+          <li><a href="../../severance/">퇴직금·실업급여</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>사이트</h4>
+        <ul>
+          <li><a href="../../about/">소개</a></li>
+          <li><a href="../../privacy/">개인정보처리방침</a></li>
+          <li><a href="../../contact/">문의</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      KCalcHub의 모든 계산 결과는 공개된 기준값과 일반적인 산식에 따른 참고 자료이며, 법률·세무·금융 자문이 아닙니다. 실제 인가·심사·지급 금액은 관련 기관의 판단에 따르므로 중요한 결정 전에 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+      <div class="visitor-counter" data-visitor-counter data-ns="kcalchub" data-locale="ko-KR" hidden>
+        <span class="vc-label">방문자</span>
+        <span class="vc-item">오늘 <strong data-vc-today>0</strong>명</span>
+        <span class="vc-sep" aria-hidden="true">·</span>
+        <span class="vc-item">전체 <strong data-vc-total>0</strong>명</span>
+      </div>
+      <div class="copy">© 2026 KCalcHub. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/visitor-counter.js?v=1"></script>
+</body>
+</html>
